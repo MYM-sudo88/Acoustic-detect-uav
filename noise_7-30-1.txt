@@ -1,0 +1,5 @@
+sample_rate=48000
+num_channels=32
+num_frames=2880000
+duration_sec=60.000000
+counter_jumps=0
