@@ -1,0 +1,9 @@
+{
+  "source": "outputs_11_3/mfcc.npz",
+  "retained_keys": [
+    "mu_frame",
+    "sd_frame",
+    "meta"
+  ],
+  "note": "Exact inference fields retained; detector training/validation/test arrays omitted."
+}

@@ -1,0 +1,1 @@
+﻿pc_time,time_str,audio_time_s,sample_index,audio_time_end_s,sample_index_end,az_raw_deg,el_raw_deg,az_corr_deg,el_corr_deg,az_disp_deg,az_smooth_deg,el_smooth_deg,az_used_deg,el_used_deg,confident,reason,best_score,peak_ratio,peak_margin,num_good_ch,good_channels,search_mode,estimated_range_m,det_confirmed,loc_trigger_gap_s,cost_ms

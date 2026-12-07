@@ -1,0 +1,68 @@
+[
+  {
+    "file": "fpga_acoustic\\simulation\\complete_ico_paired_error_changes.py",
+    "reason": "Portable path/output adaptation",
+    "old": "HERE / \"results\" / \"complex\" / \"trial_results.csv\"",
+    "new": "HERE / \"results_12_2\" / \"complex\" / \"trial_results.csv\""
+  },
+  {
+    "file": "fpga_acoustic\\cnn_srp_realtime_real_rtk_5_31.py",
+    "reason": "Portable path/output adaptation",
+    "old": "cfg.model_path = r\"G:\\acoustic_python\\Models_2026_11_3\\cnn_mfcc.pt\"",
+    "new": "cfg.model_path = str(ROOT.parent / \"models/detector/cnn_mfcc.pt\")"
+  },
+  {
+    "file": "fpga_acoustic\\cnn_srp_realtime_real_rtk_5_31.py",
+    "reason": "Portable path/output adaptation",
+    "old": "cfg.npz_path = r\"G:\\acoustic_python\\outputs_11_3\\mfcc.npz\"",
+    "new": "cfg.npz_path = str(ROOT.parent / \"models/detector/mfcc_inference_norm.npz\")"
+  },
+  {
+    "file": "fpga_acoustic\\cnn_srp_realtime_real_rtk_5_31.py",
+    "reason": "Portable path/output adaptation",
+    "old": "path = Path(path_text)",
+    "new": "path = Path(path_text.replace(chr(92), \"/\"))"
+  },
+  {
+    "file": "fpga_acoustic\\cnn_srp_realtime_real_rtk_optimized.py",
+    "reason": "Portable path/output adaptation",
+    "old": "path = Path(path_text)",
+    "new": "path = Path(path_text.replace(chr(92), \"/\"))"
+  },
+  {
+    "file": "fpga_acoustic\\rtk\\analyze_sync_session_12_2_1.py",
+    "reason": "Portable path/output adaptation",
+    "old": "SESSION = Path(r\"G:\\ultralytics-main-mym_7_15\\caiji_sessions\\12_2_1\")",
+    "new": "SESSION = ROOT.parent / \"data\" / \"sync_session\" / \"12_2_1\""
+  },
+  {
+    "file": "fpga_acoustic\\rtk\\analyze_sync_session_12_2_1.py",
+    "reason": "Portable path/output adaptation",
+    "old": "OUT = ROOT / \"rtk\" / \"sync_analysis_12_2_1\"",
+    "new": "OUT = ROOT.parent / \"reproduced\" / \"sync_analysis_12_2_1\""
+  },
+  {
+    "file": "fpga_acoustic\\rtk\\plot_compare_rtk_srp_cnn_trajectory.py",
+    "reason": "Portable path/output adaptation",
+    "old": "path = Path(path_text)",
+    "new": "path = Path(path_text.replace(chr(92), \"/\"))"
+  },
+  {
+    "file": "matlab\\plot_9_1.m",
+    "reason": "Portable path/output adaptation",
+    "old": "weight_output_dir = 'G:\\acoustic_python\\fpga_acoustic\\simulation\\weight_sensitivity';",
+    "new": "weight_output_dir = fullfile(fileparts(mfilename('fullpath')), 'runs', 'weight_sensitivity');"
+  },
+  {
+    "file": "matlab\\plot_9_1.m",
+    "reason": "Portable path/output adaptation",
+    "old": "wav_path = 'G:\\acoustic_python\\fpga_acoustic\\datasets_hhxx\\hhxx_4.wav';",
+    "new": "wav_path = fullfile(fileparts(mfilename('fullpath')), '..', 'fpga_acoustic', 'datasets_hhxx', 'hhxx_4_analysis_windows.wav');"
+  },
+  {
+    "file": "fpga_acoustic\\simulation\\analyze_hhxx_band_energy_snr.py",
+    "reason": "Portable path/output adaptation",
+    "old": "default=ROOT / \"datasets_hhxx\" / \"hhxx_4.wav\"",
+    "new": "default=ROOT.parent / \"datasets_hhxx\" / \"hhxx_4_analysis_windows.wav\""
+  }
+]

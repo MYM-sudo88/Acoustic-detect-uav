@@ -1,0 +1,389 @@
+[
+  {
+    "epoch": 1,
+    "train_mse": 0.22207466725792205,
+    "val_mse": 0.09884998947381973,
+    "val_angular_mae_deg": 27.79853057861328,
+    "fixed_mse": 0.12531860172748566,
+    "fixed_angular_mae_deg": 32.414146423339844,
+    "selection_angular_mae_deg": 32.414146423339844
+  },
+  {
+    "epoch": 2,
+    "train_mse": 0.04010655478175197,
+    "val_mse": 0.01307359617203474,
+    "val_angular_mae_deg": 9.221771240234375,
+    "fixed_mse": 0.01618463732302189,
+    "fixed_angular_mae_deg": 9.3434419631958,
+    "selection_angular_mae_deg": 9.3434419631958
+  },
+  {
+    "epoch": 3,
+    "train_mse": 0.014025618255670582,
+    "val_mse": 0.008306889794766903,
+    "val_angular_mae_deg": 7.222992897033691,
+    "fixed_mse": 0.011958880349993706,
+    "fixed_angular_mae_deg": 8.103339195251465,
+    "selection_angular_mae_deg": 8.103339195251465
+  },
+  {
+    "epoch": 4,
+    "train_mse": 0.010351492923551373,
+    "val_mse": 0.006374891847372055,
+    "val_angular_mae_deg": 6.59688138961792,
+    "fixed_mse": 0.009113755077123642,
+    "fixed_angular_mae_deg": 7.739284515380859,
+    "selection_angular_mae_deg": 7.739284515380859
+  },
+  {
+    "epoch": 5,
+    "train_mse": 0.008213199841390764,
+    "val_mse": 0.004978846292942762,
+    "val_angular_mae_deg": 5.585148334503174,
+    "fixed_mse": 0.00888068601489067,
+    "fixed_angular_mae_deg": 7.44085168838501,
+    "selection_angular_mae_deg": 7.44085168838501
+  },
+  {
+    "epoch": 6,
+    "train_mse": 0.0075613292033917135,
+    "val_mse": 0.004663160070776939,
+    "val_angular_mae_deg": 5.550038814544678,
+    "fixed_mse": 0.007578516844660044,
+    "fixed_angular_mae_deg": 7.147097110748291,
+    "selection_angular_mae_deg": 7.147097110748291
+  },
+  {
+    "epoch": 7,
+    "train_mse": 0.006858045900506633,
+    "val_mse": 0.005672819446772337,
+    "val_angular_mae_deg": 6.293071269989014,
+    "fixed_mse": 0.007006325758993626,
+    "fixed_angular_mae_deg": 7.161466598510742,
+    "selection_angular_mae_deg": 7.161466598510742
+  },
+  {
+    "epoch": 8,
+    "train_mse": 0.00846632573354457,
+    "val_mse": 0.005115558858960867,
+    "val_angular_mae_deg": 5.868420600891113,
+    "fixed_mse": 0.006983471103012562,
+    "fixed_angular_mae_deg": 6.987943172454834,
+    "selection_angular_mae_deg": 6.987943172454834
+  },
+  {
+    "epoch": 9,
+    "train_mse": 0.0068601975882692,
+    "val_mse": 0.003927438519895077,
+    "val_angular_mae_deg": 5.158409118652344,
+    "fixed_mse": 0.005630449391901493,
+    "fixed_angular_mae_deg": 6.309398174285889,
+    "selection_angular_mae_deg": 6.309398174285889
+  },
+  {
+    "epoch": 10,
+    "train_mse": 0.00619755605501788,
+    "val_mse": 0.0034695754293352365,
+    "val_angular_mae_deg": 4.660293102264404,
+    "fixed_mse": 0.00652989512309432,
+    "fixed_angular_mae_deg": 6.658790111541748,
+    "selection_angular_mae_deg": 6.658790111541748
+  },
+  {
+    "epoch": 11,
+    "train_mse": 0.006173877877050212,
+    "val_mse": 0.004698248114436865,
+    "val_angular_mae_deg": 5.71956205368042,
+    "fixed_mse": 0.004865243099629879,
+    "fixed_angular_mae_deg": 6.228986740112305,
+    "selection_angular_mae_deg": 6.228986740112305
+  },
+  {
+    "epoch": 12,
+    "train_mse": 0.006215366767719388,
+    "val_mse": 0.003759765764698386,
+    "val_angular_mae_deg": 4.98322868347168,
+    "fixed_mse": 0.006373375654220581,
+    "fixed_angular_mae_deg": 6.653878211975098,
+    "selection_angular_mae_deg": 6.653878211975098
+  },
+  {
+    "epoch": 13,
+    "train_mse": 0.005463425685385508,
+    "val_mse": 0.003859976539388299,
+    "val_angular_mae_deg": 5.130525588989258,
+    "fixed_mse": 0.004913520999252796,
+    "fixed_angular_mae_deg": 6.110400199890137,
+    "selection_angular_mae_deg": 6.110400199890137
+  },
+  {
+    "epoch": 14,
+    "train_mse": 0.004799548303708434,
+    "val_mse": 0.0030406031291931868,
+    "val_angular_mae_deg": 4.328733921051025,
+    "fixed_mse": 0.00423793587833643,
+    "fixed_angular_mae_deg": 5.334500789642334,
+    "selection_angular_mae_deg": 5.334500789642334
+  },
+  {
+    "epoch": 15,
+    "train_mse": 0.004460943812903549,
+    "val_mse": 0.0031674024648964405,
+    "val_angular_mae_deg": 4.591601371765137,
+    "fixed_mse": 0.004628798458725214,
+    "fixed_angular_mae_deg": 5.7639384269714355,
+    "selection_angular_mae_deg": 5.7639384269714355
+  },
+  {
+    "epoch": 16,
+    "train_mse": 0.005158564009304557,
+    "val_mse": 0.003466817084699869,
+    "val_angular_mae_deg": 4.81814432144165,
+    "fixed_mse": 0.0048390650190413,
+    "fixed_angular_mae_deg": 5.428534984588623,
+    "selection_angular_mae_deg": 5.428534984588623
+  },
+  {
+    "epoch": 17,
+    "train_mse": 0.005394853335539145,
+    "val_mse": 0.003083606716245413,
+    "val_angular_mae_deg": 4.531067371368408,
+    "fixed_mse": 0.004273734986782074,
+    "fixed_angular_mae_deg": 5.540982723236084,
+    "selection_angular_mae_deg": 5.540982723236084
+  },
+  {
+    "epoch": 18,
+    "train_mse": 0.004504671519888299,
+    "val_mse": 0.0029443134553730488,
+    "val_angular_mae_deg": 4.374556541442871,
+    "fixed_mse": 0.0042511895298957825,
+    "fixed_angular_mae_deg": 5.573946952819824,
+    "selection_angular_mae_deg": 5.573946952819824
+  },
+  {
+    "epoch": 19,
+    "train_mse": 0.004465230191791696,
+    "val_mse": 0.002711568959057331,
+    "val_angular_mae_deg": 4.216811656951904,
+    "fixed_mse": 0.003766542300581932,
+    "fixed_angular_mae_deg": 5.137247085571289,
+    "selection_angular_mae_deg": 5.137247085571289
+  },
+  {
+    "epoch": 20,
+    "train_mse": 0.00442494116058307,
+    "val_mse": 0.002591019030660391,
+    "val_angular_mae_deg": 4.008103847503662,
+    "fixed_mse": 0.004110454116016626,
+    "fixed_angular_mae_deg": 5.084556579589844,
+    "selection_angular_mae_deg": 5.084556579589844
+  },
+  {
+    "epoch": 21,
+    "train_mse": 0.004916583004939769,
+    "val_mse": 0.00343728787265718,
+    "val_angular_mae_deg": 4.88363790512085,
+    "fixed_mse": 0.004004139918833971,
+    "fixed_angular_mae_deg": 5.489842891693115,
+    "selection_angular_mae_deg": 5.489842891693115
+  },
+  {
+    "epoch": 22,
+    "train_mse": 0.00453040880217616,
+    "val_mse": 0.0030551496893167496,
+    "val_angular_mae_deg": 4.542373180389404,
+    "fixed_mse": 0.0038699533324688673,
+    "fixed_angular_mae_deg": 5.17271089553833,
+    "selection_angular_mae_deg": 5.17271089553833
+  },
+  {
+    "epoch": 23,
+    "train_mse": 0.003994076562646244,
+    "val_mse": 0.002249025972560048,
+    "val_angular_mae_deg": 3.685234308242798,
+    "fixed_mse": 0.0032198738772422075,
+    "fixed_angular_mae_deg": 4.52726411819458,
+    "selection_angular_mae_deg": 4.52726411819458
+  },
+  {
+    "epoch": 24,
+    "train_mse": 0.003654411237221211,
+    "val_mse": 0.002837014850229025,
+    "val_angular_mae_deg": 4.194943428039551,
+    "fixed_mse": 0.0032496738713234663,
+    "fixed_angular_mae_deg": 4.772838115692139,
+    "selection_angular_mae_deg": 4.772838115692139
+  },
+  {
+    "epoch": 25,
+    "train_mse": 0.004155659698881209,
+    "val_mse": 0.002766404766589403,
+    "val_angular_mae_deg": 4.267712593078613,
+    "fixed_mse": 0.0032714304979890585,
+    "fixed_angular_mae_deg": 4.824057102203369,
+    "selection_angular_mae_deg": 4.824057102203369
+  },
+  {
+    "epoch": 26,
+    "train_mse": 0.003792839972967548,
+    "val_mse": 0.0025847877841442823,
+    "val_angular_mae_deg": 4.054325103759766,
+    "fixed_mse": 0.003127981210127473,
+    "fixed_angular_mae_deg": 4.4809675216674805,
+    "selection_angular_mae_deg": 4.4809675216674805
+  },
+  {
+    "epoch": 27,
+    "train_mse": 0.003571555617132357,
+    "val_mse": 0.0022936773020774126,
+    "val_angular_mae_deg": 3.8259270191192627,
+    "fixed_mse": 0.0027634676080197096,
+    "fixed_angular_mae_deg": 4.313477516174316,
+    "selection_angular_mae_deg": 4.313477516174316
+  },
+  {
+    "epoch": 28,
+    "train_mse": 0.0035456004718850765,
+    "val_mse": 0.0022967224940657616,
+    "val_angular_mae_deg": 3.8245530128479004,
+    "fixed_mse": 0.0030238167382776737,
+    "fixed_angular_mae_deg": 4.304991245269775,
+    "selection_angular_mae_deg": 4.304991245269775
+  },
+  {
+    "epoch": 29,
+    "train_mse": 0.0032945542646172854,
+    "val_mse": 0.002339316764846444,
+    "val_angular_mae_deg": 3.8934326171875,
+    "fixed_mse": 0.002881447784602642,
+    "fixed_angular_mae_deg": 4.533084392547607,
+    "selection_angular_mae_deg": 4.533084392547607
+  },
+  {
+    "epoch": 30,
+    "train_mse": 0.003043602403652455,
+    "val_mse": 0.0022428473457694054,
+    "val_angular_mae_deg": 3.779438018798828,
+    "fixed_mse": 0.0025068523827940226,
+    "fixed_angular_mae_deg": 4.044754505157471,
+    "selection_angular_mae_deg": 4.044754505157471
+  },
+  {
+    "epoch": 31,
+    "train_mse": 0.002963389461261353,
+    "val_mse": 0.0021546166390180588,
+    "val_angular_mae_deg": 3.7339069843292236,
+    "fixed_mse": 0.0027596887666732073,
+    "fixed_angular_mae_deg": 4.176901817321777,
+    "selection_angular_mae_deg": 4.176901817321777
+  },
+  {
+    "epoch": 32,
+    "train_mse": 0.0037385092748861226,
+    "val_mse": 0.0024799485690891743,
+    "val_angular_mae_deg": 4.068263053894043,
+    "fixed_mse": 0.0030022074934095144,
+    "fixed_angular_mae_deg": 4.570668697357178,
+    "selection_angular_mae_deg": 4.570668697357178
+  },
+  {
+    "epoch": 33,
+    "train_mse": 0.0031726351340434383,
+    "val_mse": 0.0021398658864200115,
+    "val_angular_mae_deg": 3.5880086421966553,
+    "fixed_mse": 0.0025882392656058073,
+    "fixed_angular_mae_deg": 3.750487804412842,
+    "selection_angular_mae_deg": 3.750487804412842
+  },
+  {
+    "epoch": 34,
+    "train_mse": 0.0029359751996318145,
+    "val_mse": 0.0022404936607927084,
+    "val_angular_mae_deg": 3.83201265335083,
+    "fixed_mse": 0.0024502023588865995,
+    "fixed_angular_mae_deg": 4.0625152587890625,
+    "selection_angular_mae_deg": 4.0625152587890625
+  },
+  {
+    "epoch": 35,
+    "train_mse": 0.002831693713752819,
+    "val_mse": 0.002286657691001892,
+    "val_angular_mae_deg": 3.8701462745666504,
+    "fixed_mse": 0.002398714190348983,
+    "fixed_angular_mae_deg": 4.0628156661987305,
+    "selection_angular_mae_deg": 4.0628156661987305
+  },
+  {
+    "epoch": 36,
+    "train_mse": 0.0033863564520808203,
+    "val_mse": 0.0020064942073076963,
+    "val_angular_mae_deg": 3.550900936126709,
+    "fixed_mse": 0.0026831761933863163,
+    "fixed_angular_mae_deg": 3.9902431964874268,
+    "selection_angular_mae_deg": 3.9902431964874268
+  },
+  {
+    "epoch": 37,
+    "train_mse": 0.0031024381917502198,
+    "val_mse": 0.002202567644417286,
+    "val_angular_mae_deg": 3.7981746196746826,
+    "fixed_mse": 0.002400034572929144,
+    "fixed_angular_mae_deg": 4.05640172958374,
+    "selection_angular_mae_deg": 4.05640172958374
+  },
+  {
+    "epoch": 38,
+    "train_mse": 0.0027822499645740856,
+    "val_mse": 0.0018349484307691455,
+    "val_angular_mae_deg": 3.3790640830993652,
+    "fixed_mse": 0.002138902898877859,
+    "fixed_angular_mae_deg": 3.6173481941223145,
+    "selection_angular_mae_deg": 3.6173481941223145
+  },
+  {
+    "epoch": 39,
+    "train_mse": 0.0025092802326461034,
+    "val_mse": 0.0022079802583903074,
+    "val_angular_mae_deg": 3.7152140140533447,
+    "fixed_mse": 0.0022269203327596188,
+    "fixed_angular_mae_deg": 3.862386465072632,
+    "selection_angular_mae_deg": 3.862386465072632
+  },
+  {
+    "epoch": 40,
+    "train_mse": 0.0025223160295614173,
+    "val_mse": 0.0016492379363626242,
+    "val_angular_mae_deg": 3.2464685440063477,
+    "fixed_mse": 0.0022708189208060503,
+    "fixed_angular_mae_deg": 3.761336088180542,
+    "selection_angular_mae_deg": 3.761336088180542
+  },
+  {
+    "epoch": 41,
+    "train_mse": 0.002717766519968531,
+    "val_mse": 0.0019425897626206279,
+    "val_angular_mae_deg": 3.5516703128814697,
+    "fixed_mse": 0.0022133910097181797,
+    "fixed_angular_mae_deg": 3.7645819187164307,
+    "selection_angular_mae_deg": 3.7645819187164307
+  },
+  {
+    "epoch": 42,
+    "train_mse": 0.002838370099198073,
+    "val_mse": 0.0019579154904931784,
+    "val_angular_mae_deg": 3.607851505279541,
+    "fixed_mse": 0.002263729926198721,
+    "fixed_angular_mae_deg": 3.8632452487945557,
+    "selection_angular_mae_deg": 3.8632452487945557
+  },
+  {
+    "epoch": 43,
+    "train_mse": 0.0026615040343520896,
+    "val_mse": 0.0018765301210805774,
+    "val_angular_mae_deg": 3.4671759605407715,
+    "fixed_mse": 0.0021645165979862213,
+    "fixed_angular_mae_deg": 3.6951327323913574,
+    "selection_angular_mae_deg": 3.6951327323913574
+  }
+]

@@ -1,0 +1,12 @@
+*.py text eol=lf
+*.md text eol=lf
+*.m text eol=lf
+*.json text eol=lf
+*.txt text eol=lf
+*.csv text
+*.pt binary
+*.npz binary
+*.npy binary
+*.wav binary
+*.pdf binary
+*.png binary

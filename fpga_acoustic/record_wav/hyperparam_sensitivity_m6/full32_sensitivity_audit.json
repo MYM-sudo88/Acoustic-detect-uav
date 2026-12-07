@@ -1,0 +1,49 @@
+{
+  "baseline_predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\real_rtk_ablation_doa_test_M1_M6_full32\\ablation_doa_predictions.csv",
+  "n_aligned_windows": 448,
+  "groups": {
+    "M5_LAMBDA0": {
+      "predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\real_rtk_ablation_doa_test_M1_M6_full32\\ablation_doa_predictions.csv",
+      "same_windows_and_truth_as_M6": true,
+      "note": "Original M5 disables regression; its loss is equivalent to lambda=0.",
+      "num_windows": 448,
+      "num_pairs": 496
+    },
+    "H_PHAT025": {
+      "predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\hyperparam_sensitivity_m6\\full32_phat025\\ablation_doa_predictions.csv",
+      "same_windows_and_truth_as_M6": true,
+      "num_windows": 448,
+      "num_pairs": 496
+    },
+    "H_PHAT005": {
+      "predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\hyperparam_sensitivity_m6\\full32_phat005\\ablation_doa_predictions.csv",
+      "same_windows_and_truth_as_M6": true,
+      "num_windows": 448,
+      "num_pairs": 496
+    },
+    "H_SIGMA05": {
+      "predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\hyperparam_sensitivity_m6\\full32_standard\\ablation_doa_predictions.csv",
+      "same_windows_and_truth_as_M6": true,
+      "num_windows": 448,
+      "num_pairs": 496
+    },
+    "H_SIGMA25": {
+      "predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\hyperparam_sensitivity_m6\\full32_standard\\ablation_doa_predictions.csv",
+      "same_windows_and_truth_as_M6": true,
+      "num_windows": 448,
+      "num_pairs": 496
+    },
+    "H_LAMBDA01": {
+      "predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\hyperparam_sensitivity_m6\\full32_standard\\ablation_doa_predictions.csv",
+      "same_windows_and_truth_as_M6": true,
+      "num_windows": 448,
+      "num_pairs": 496
+    },
+    "H_LAMBDA10": {
+      "predictions": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\hyperparam_sensitivity_m6\\full32_standard\\ablation_doa_predictions.csv",
+      "same_windows_and_truth_as_M6": true,
+      "num_windows": 448,
+      "num_pairs": 496
+    }
+  }
+}

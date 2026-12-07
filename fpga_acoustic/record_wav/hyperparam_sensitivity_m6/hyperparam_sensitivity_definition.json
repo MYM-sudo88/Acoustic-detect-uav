@@ -1,0 +1,28 @@
+{
+  "source_dataset": "G:\\acoustic_python\\fpga_acoustic\\record_wav\\real_rtk_absolute_dataset_6_8_2",
+  "baseline": {
+    "model": "original M6",
+    "phat_step": 0.1,
+    "sigma_samples": 1.5,
+    "lambda_regression": 0.5,
+    "epsilon": 1e-12
+  },
+  "planned_training_groups": [
+    "H_LAMBDA01",
+    "H_LAMBDA10",
+    "H_PHAT005",
+    "H_PHAT025",
+    "H_SIGMA05",
+    "H_SIGMA25"
+  ],
+  "completed_training_groups": [
+    "H_PHAT025",
+    "H_PHAT005",
+    "H_SIGMA05",
+    "H_SIGMA25",
+    "H_LAMBDA01",
+    "H_LAMBDA10"
+  ],
+  "lambda_zero_reference": "Original M5 has lambda=0 with the same Multi-PHAT/soft-label components",
+  "comparison_rule": "Same source windows and RTK labels; use the same full-array DOA test set for paper metrics"
+}

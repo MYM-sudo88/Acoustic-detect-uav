@@ -1,0 +1,69 @@
+{
+  "source_wav": "G:\\acoustic_python\\fpga_acoustic\\datasets_hhxx\\hhxx_4.wav",
+  "source_channel_zero_based": 1,
+  "source_time_range_s": [
+    20.0,
+    50.0
+  ],
+  "source_caveat": "recorded UAV channel includes residual background",
+  "noise_windows_s": null,
+  "noise_caveat": "independent Gaussian white noise per channel",
+  "input_snr_reference_hz": [
+    100,
+    3000
+  ],
+  "processing_bands_hz": [
+    [
+      100,
+      500
+    ],
+    [
+      100,
+      1950
+    ],
+    [
+      500,
+      1500
+    ],
+    [
+      500,
+      1950
+    ],
+    [
+      500,
+      3000
+    ]
+  ],
+  "array_geometry_source": "G:\\acoustic_python\\fpga_acoustic\\simulation\\offline_doa_sim_compare_snr.py",
+  "array_channels": 32,
+  "microphone_pairs": 496,
+  "simulation": "far-field fractional-delay plane waves",
+  "noise_kind": "white",
+  "method": "SRP-PHAT alpha=1; pairwise GCC; global coarse plus local fine grid",
+  "filter": "order-4 Butterworth SOS, forward-backward zero phase",
+  "sample_rate_input_hz": 48000,
+  "sample_rate_processing_hz": 16000,
+  "window_seconds": 0.8,
+  "random_seed": 20261125,
+  "azimuths_deg": [
+    -125,
+    -65,
+    -5,
+    55,
+    115
+  ],
+  "elevations_deg": [
+    12,
+    30,
+    48
+  ],
+  "snrs_db": [
+    -10.0,
+    -5.0,
+    0.0,
+    5.0,
+    10.0
+  ],
+  "reps_per_direction": 3,
+  "elapsed_seconds": 272.36441730000115
+}

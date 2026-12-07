@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-07",
+  "environment": {
+    "python": "3.10.19",
+    "torch": "2.2.2",
+    "numpy": "1.26.4",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7",
+    "soundfile": "0.13.1",
+    "librosa": "0.11.0",
+    "pyserial": "3.5"
+  },
+  "passed": [
+    "Python syntax and literal credential checks",
+    "result-key and model-alias checks",
+    "real RTK CNN CPU forward",
+    "simulation CNN CPU forward",
+    "IcoCNN v4 checkpoint load",
+    "CNN-MFCC detector checkpoint + reduced normalization load",
+    "IcoCNN pipeline waveform/steering/upper-output validation",
+    "IcoCNN source/scene plan verification: 1728/99/50",
+    "one-repeat IcoCNN-only azimuth entry point",
+    "one-repeat IcoCNN-only SNR entry point",
+    "one-repeat IcoCNN-only complex-environment entry point: all 11 conditions",
+    "four-method figure regeneration",
+    "10 s / 2000 bootstrap real-flight analysis",
+    "217-probe synchronization/RTK analysis",
+    "band-energy numeric columns match original at rtol=1e-10, atol=1e-12",
+    "real-flight bootstrap numeric columns match original at rtol=1e-10, atol=1e-12",
+    "all copied original source files unchanged"
+  ],
+  "not_run": [
+    "full retraining",
+    "full CUDA Monte Carlo",
+    "MATLAB execution",
+    "physical FTDI/RTK/camera acquisition"
+  ],
+  "missing": "original component-ablation real_rtk_ablation_M1_M6 checkpoints not located",
+  "temporary_outputs": "outside release folder in github_release_build/validation_outputs_20261207"
+}

@@ -1,0 +1,7 @@
+﻿group,changed_factor,changed_value,phat_step,n_alpha,sigma_samples,lambda_regression,epsilon,best_epoch,test_mae_expected_samples,test_rmse_expected_samples,test_p95_expected_samples,model_dir
+H_PHAT025,phat_step,0.25,0.25,5,1.5,0.5,1e-12,9,2.9357643127441406,7.829736709594727,11.652450418472101,G:\acoustic_python\fpga_acoustic\record_wav\hyperparam_sensitivity_m6\H_PHAT025
+H_PHAT005,phat_step,0.05,0.05,21,1.5,0.5,1e-12,6,2.956007719039917,7.807132244110107,11.600968933105452,G:\acoustic_python\fpga_acoustic\record_wav\hyperparam_sensitivity_m6\H_PHAT005
+H_SIGMA05,sigma,0.5,0.1,11,0.5,0.5,1e-12,6,2.9667022228240967,7.8729047775268555,11.911214637756302,G:\acoustic_python\fpga_acoustic\record_wav\hyperparam_sensitivity_m6\H_SIGMA05
+H_SIGMA25,sigma,2.5,0.1,11,2.5,0.5,1e-12,6,2.959904432296753,7.750180244445801,11.731347322463872,G:\acoustic_python\fpga_acoustic\record_wav\hyperparam_sensitivity_m6\H_SIGMA25
+H_LAMBDA01,lambda,0.1,0.1,11,1.5,0.1,1e-12,3,2.9497334957122803,7.830770015716553,12.311722469329753,G:\acoustic_python\fpga_acoustic\record_wav\hyperparam_sensitivity_m6\H_LAMBDA01
+H_LAMBDA10,lambda,1.0,0.1,11,1.5,1.0,1e-12,3,2.930206775665283,7.739767551422119,12.589465188980098,G:\acoustic_python\fpga_acoustic\record_wav\hyperparam_sensitivity_m6\H_LAMBDA10

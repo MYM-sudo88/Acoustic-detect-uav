@@ -1,0 +1,104 @@
+[
+  {
+    "path": "fpga_acoustic/models_cnn-srp-phat/tdoa_cnn.pt",
+    "role": "available real RTK-trained CNN inference checkpoint",
+    "bytes": 6839086,
+    "sha256": "6c55b838d6596ae2bbfc1c46fd8a7775942b7b88a21a5dbb901e10ad8f72594f"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D1/M6/tdoa_cnn.pt",
+    "role": "real RTK training-data ablation; legacy D4 = paper D3",
+    "bytes": 6839342,
+    "sha256": "573e5af07774cb8cb4b332cb68f47a8eba9314d9e913807287a713a7f5df1e11"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D2/M6/tdoa_cnn.pt",
+    "role": "real RTK training-data ablation; legacy D4 = paper D3",
+    "bytes": 6839342,
+    "sha256": "08b0a3209f30f21d0fb9e279937237370090642291730ce7ca261035a04acf9b"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D4/M6/tdoa_cnn.pt",
+    "role": "real RTK training-data ablation; legacy D4 = paper D3",
+    "bytes": 6839342,
+    "sha256": "0f63f51e9d34d27784c5f62f5c362ea9e6c101958fcab5a74df3f9c8de8e9591"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA01/tdoa_cnn.pt",
+    "role": "real RTK M6 hyperparameter variant",
+    "bytes": 6839342,
+    "sha256": "c5ed4c7cd332103d84b25ef2b2aff67185fe0267697605b7f0f69b443a186558"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA10/tdoa_cnn.pt",
+    "role": "real RTK M6 hyperparameter variant",
+    "bytes": 6839342,
+    "sha256": "b45bf95997b67c66f7c81c5d23d7bd239d6df849eedd3a7e6a72738c0fe91127"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT005/tdoa_cnn.pt",
+    "role": "real RTK M6 hyperparameter variant",
+    "bytes": 6839470,
+    "sha256": "a43aeaa3c93261c5f80e3d644285767c0194870cca59866d959c3d9be3256ce1"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT025/tdoa_cnn.pt",
+    "role": "real RTK M6 hyperparameter variant",
+    "bytes": 6839278,
+    "sha256": "b0707e5ee0ebf57d788f2f0baf31bdba6a67c8040c6d0d382a2f233e068de1ab"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA05/tdoa_cnn.pt",
+    "role": "real RTK M6 hyperparameter variant",
+    "bytes": 6839342,
+    "sha256": "0e2ebd59beab387f874ef0a200def7dbfce9fab55587c6ad6ca0fce5af72637e"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA25/tdoa_cnn.pt",
+    "role": "real RTK M6 hyperparameter variant",
+    "bytes": 6839342,
+    "sha256": "7faa428be0591c737cce6046dc14093c35b18f565d494172d1dd4868e31516bb"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_absolute_fixed_split_6_8_2/tdoa_cnn.pt",
+    "role": "available real RTK-trained CNN inference checkpoint",
+    "bytes": 6839086,
+    "sha256": "6c55b838d6596ae2bbfc1c46fd8a7775942b7b88a21a5dbb901e10ad8f72594f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results/best.pt",
+    "role": "IcoCNN corrected v4, epoch 38",
+    "bytes": 1182480,
+    "sha256": "82e904bfd3832a1feb5190259ef72223f2ae50eb174d3a53d8cb3bae9e12d872"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/best.pt",
+    "role": "IcoCNN corrected v4, epoch 38",
+    "bytes": 1182480,
+    "sha256": "82e904bfd3832a1feb5190259ef72223f2ae50eb174d3a53d8cb3bae9e12d872"
+  },
+  {
+    "path": "fpga_acoustic/simulation/TDOA_Models_5_11_hhxx/tdoa_cnn.pt",
+    "role": "simulation CNN-TDOA reference",
+    "bytes": 6837742,
+    "sha256": "a1deea4b3a4414bf4e873363aff7d39cfa0da29898a9dd24c417c3d072d8ee08"
+  },
+  {
+    "path": "LSTM_Models_5_11_hhxx/mfcc.pt",
+    "role": "historical classification model; not a delay model",
+    "bytes": 5325494,
+    "sha256": "07855f18ff7360a04ac4636b3b81329e8ebdfab960a6f1a3ae397e6f684cbb14"
+  },
+  {
+    "path": "models/detector/cnn_mfcc.pt",
+    "role": "active CNN-MFCC detection model",
+    "bytes": 1033390,
+    "sha256": "955b327480ef7f29a212eeede62d3f92ba28057631602490d2d308765b21d16c"
+  },
+  {
+    "path": "TDOA_Models_5_11_hhxx/tdoa_cnn.pt",
+    "role": "simulation CNN-TDOA reference",
+    "bytes": 6837742,
+    "sha256": "a1deea4b3a4414bf4e873363aff7d39cfa0da29898a9dd24c417c3d072d8ee08"
+  }
+]

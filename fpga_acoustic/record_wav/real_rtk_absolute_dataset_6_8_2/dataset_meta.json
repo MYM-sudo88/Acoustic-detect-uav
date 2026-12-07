@@ -1,0 +1,2928 @@
+{
+  "task": "absolute_rtk_cnn_tdoa_dataset",
+  "manifest": "fixed_point_rtk_manifest_cleaned_6_8_resplit.json",
+  "out_dir": "real_rtk_absolute_dataset_6_8_2",
+  "num_channels": 32,
+  "rtk_coord_global": "auto",
+  "label_mode": "absolute_rtk_relative_to_array_center",
+  "fs_proc": 16000,
+  "seg_dur": 0.8,
+  "seg_hop": 0.4,
+  "seg_len_samples": 12800,
+  "hop_len_samples": 6400,
+  "max_lag": 48,
+  "lag_grid": [
+    -48.0,
+    -47.0,
+    -46.0,
+    -45.0,
+    -44.0,
+    -43.0,
+    -42.0,
+    -41.0,
+    -40.0,
+    -39.0,
+    -38.0,
+    -37.0,
+    -36.0,
+    -35.0,
+    -34.0,
+    -33.0,
+    -32.0,
+    -31.0,
+    -30.0,
+    -29.0,
+    -28.0,
+    -27.0,
+    -26.0,
+    -25.0,
+    -24.0,
+    -23.0,
+    -22.0,
+    -21.0,
+    -20.0,
+    -19.0,
+    -18.0,
+    -17.0,
+    -16.0,
+    -15.0,
+    -14.0,
+    -13.0,
+    -12.0,
+    -11.0,
+    -10.0,
+    -9.0,
+    -8.0,
+    -7.0,
+    -6.0,
+    -5.0,
+    -4.0,
+    -3.0,
+    -2.0,
+    -1.0,
+    0.0,
+    1.0,
+    2.0,
+    3.0,
+    4.0,
+    5.0,
+    6.0,
+    7.0,
+    8.0,
+    9.0,
+    10.0,
+    11.0,
+    12.0,
+    13.0,
+    14.0,
+    15.0,
+    16.0,
+    17.0,
+    18.0,
+    19.0,
+    20.0,
+    21.0,
+    22.0,
+    23.0,
+    24.0,
+    25.0,
+    26.0,
+    27.0,
+    28.0,
+    29.0,
+    30.0,
+    31.0,
+    32.0,
+    33.0,
+    34.0,
+    35.0,
+    36.0,
+    37.0,
+    38.0,
+    39.0,
+    40.0,
+    41.0,
+    42.0,
+    43.0,
+    44.0,
+    45.0,
+    46.0,
+    47.0,
+    48.0
+  ],
+  "alpha_list": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "band_low_hz": 80.0,
+  "band_high_hz": 6000.0,
+  "soft_sigma_samples": 1.5,
+  "rel_sigma_samples": 2.0,
+  "sound_speed": 343.0,
+  "geometry_source": "nominal_geometry",
+  "mic_xyz_m": [
+    [
+      0.28581899404525757,
+      0.0,
+      0.0
+    ],
+    [
+      0.14291399717330933,
+      0.0,
+      0.0
+    ],
+    [
+      0.45922601222991943,
+      0.0,
+      0.0
+    ],
+    [
+      0.37198498845100403,
+      0.0,
+      0.0
+    ],
+    [
+      0.20210455358028412,
+      0.20210455358028412,
+      0.0
+    ],
+    [
+      0.10105545818805695,
+      0.10105545818805695,
+      0.0
+    ],
+    [
+      0.3247218132019043,
+      0.3247218132019043,
+      0.0
+    ],
+    [
+      0.2630331218242645,
+      0.2630331218242645,
+      0.0
+    ],
+    [
+      1.7501366632027527e-17,
+      0.28581899404525757,
+      0.0
+    ],
+    [
+      8.750958767157744e-18,
+      0.14291399717330933,
+      0.0
+    ],
+    [
+      2.811948214559304e-17,
+      0.45922601222991943,
+      0.0
+    ],
+    [
+      2.2777511699417412e-17,
+      0.37198498845100403,
+      0.0
+    ],
+    [
+      -0.20210455358028412,
+      0.20210455358028412,
+      0.0
+    ],
+    [
+      -0.10105545818805695,
+      0.10105545818805695,
+      0.0
+    ],
+    [
+      -0.3247218132019043,
+      0.3247218132019043,
+      0.0
+    ],
+    [
+      -0.2630331218242645,
+      0.2630331218242645,
+      0.0
+    ],
+    [
+      -0.28581899404525757,
+      3.5002733264055054e-17,
+      0.0
+    ],
+    [
+      -0.14291399717330933,
+      1.7501917534315487e-17,
+      0.0
+    ],
+    [
+      -0.45922601222991943,
+      5.623896429118608e-17,
+      0.0
+    ],
+    [
+      -0.37198498845100403,
+      4.5555023398834824e-17,
+      0.0
+    ],
+    [
+      -0.20210455358028412,
+      -0.20210455358028412,
+      0.0
+    ],
+    [
+      -0.10105545818805695,
+      -0.10105545818805695,
+      0.0
+    ],
+    [
+      -0.3247218132019043,
+      -0.3247218132019043,
+      0.0
+    ],
+    [
+      -0.2630331218242645,
+      -0.2630331218242645,
+      0.0
+    ],
+    [
+      -5.2504098241721355e-17,
+      -0.28581899404525757,
+      0.0
+    ],
+    [
+      -2.625287630147323e-17,
+      -0.14291399717330933,
+      0.0
+    ],
+    [
+      -8.435844643677913e-17,
+      -0.45922601222991943,
+      0.0
+    ],
+    [
+      -6.833253675261346e-17,
+      -0.37198498845100403,
+      0.0
+    ],
+    [
+      0.20210455358028412,
+      -0.20210455358028412,
+      0.0
+    ],
+    [
+      0.10105545818805695,
+      -0.10105545818805695,
+      0.0
+    ],
+    [
+      0.3247218132019043,
+      -0.3247218132019043,
+      0.0
+    ],
+    [
+      0.2630331218242645,
+      -0.2630331218242645,
+      0.0
+    ]
+  ],
+  "channel_map": [
+    1,
+    0,
+    3,
+    2,
+    5,
+    4,
+    7,
+    6,
+    9,
+    8,
+    11,
+    10,
+    13,
+    12,
+    15,
+    14,
+    17,
+    16,
+    19,
+    18,
+    21,
+    20,
+    23,
+    22,
+    25,
+    24,
+    27,
+    26,
+    29,
+    28,
+    31,
+    30
+  ],
+  "pair_mode": "long",
+  "num_pairs": 160,
+  "pairs_per_window": 64,
+  "min_baseline_m": 0.08,
+  "max_pairs": 160,
+  "pair_geom_fields": [
+    "dx",
+    "dy",
+    "dz",
+    "center_x",
+    "center_y",
+    "center_z",
+    "baseline",
+    "sin_pair_angle",
+    "cos_pair_angle",
+    "max_tdoa_samples"
+  ],
+  "shard_counts": {
+    "train": 4,
+    "val": 2,
+    "test": 2
+  },
+  "sample_counts": {
+    "train": 156416,
+    "val": 57216,
+    "test": 52480
+  },
+  "files": [
+    {
+      "file_index": 0,
+      "name": "az_135_d4_h2_array_north",
+      "split": "train",
+      "wav": "real_uav_records\\20260517_161138_az_135_d4_h2_array_north.wav",
+      "audio_time_csv": "real_uav_records\\20260517_161138_az_135_d4_h2_array_north_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\135_4_2.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 90.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.287412274641944,
+            -2.5713553218246457
+          ],
+          "north": [
+            -3.1384324467912306,
+            -2.5763829980518165
+          ],
+          "up": [
+            -0.4969012494228283,
+            2.1378986326080613
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -2.8284270763397217,
+        2.8284270763397217,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.2209470272064209,
+        "dy_median_m": 0.3709404468536377,
+        "dz_median_m": 0.11292612552642822,
+        "xy_median_m": 0.43155616572362576,
+        "xy_p90_m": 0.46654825913077796,
+        "err3_median_m": 0.44621680591373336,
+        "err3_p90_m": 0.48067300272942215
+      },
+      "source_range_summary": {
+        "median_m": 4.419462203979492,
+        "p90_m": 4.459481906890869,
+        "max_m": 4.467442989349365
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-17 16:11:40.639000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 1,
+      "name": "az_135_d4_h3_array_north",
+      "split": "train",
+      "wav": "real_uav_records\\20260517_161526_az_135_d4_h3_array_north.wav",
+      "audio_time_csv": "real_uav_records\\20260517_161526_az_135_d4_h3_array_north_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\135_4_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 90.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.8745380113983896,
+            -2.0606465480876412
+          ],
+          "north": [
+            -6.116085391728633,
+            -2.7215927131099185
+          ],
+          "up": [
+            1.19629711534538,
+            4.152798249320158
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -2.8284270763397217,
+        2.8284270763397217,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.6037541627883911,
+        "dy_median_m": 0.8718762397766113,
+        "dz_median_m": 0.10133528709411621,
+        "xy_median_m": 1.0777410027758194,
+        "xy_p90_m": 1.1576871692527333,
+        "err3_median_m": 1.0824834833737917,
+        "err3_p90_m": 1.161599669184678
+      },
+      "source_range_summary": {
+        "median_m": 5.063024282455444,
+        "p90_m": 5.15401258468628,
+        "max_m": 5.2095046043396
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-17 16:15:27.203000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 2,
+      "name": "az_90_d4_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260517_162344_az_90_d4_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260517_162344_az_90_d4_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\90_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.487599606979688,
+            -2.4357639943952476
+          ],
+          "north": [
+            -3.2608999864611543,
+            -2.1540371341354336
+          ],
+          "up": [
+            -0.4746013022568577,
+            3.0721986372435324
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        4.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.2876036465167999,
+        "dy_median_m": -0.35509026050567627,
+        "dz_median_m": -0.045084238052368164,
+        "xy_median_m": 0.4444184190591265,
+        "xy_p90_m": 0.5522500351350382,
+        "err3_median_m": 0.4476950316374417,
+        "err3_p90_m": 0.5533574002822265
+      },
+      "source_range_summary": {
+        "median_m": 3.6523900032043457,
+        "p90_m": 3.673544692993164,
+        "max_m": 3.6915853023529053
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-17 16:23:45.728000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 3,
+      "name": "az_90_d4_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260517_162557_az_90_d4_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260517_162557_az_90_d4_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\90_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.487599606979688,
+            -2.4357639943952476
+          ],
+          "north": [
+            -3.2608999864611543,
+            -2.1540371341354336
+          ],
+          "up": [
+            -0.4746013022568577,
+            3.0721986372435324
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        4.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.23075807839632034,
+        "dy_median_m": 0.1626887321472168,
+        "dz_median_m": -0.10483229160308838,
+        "xy_median_m": 0.3145056119991917,
+        "xy_p90_m": 0.7394983538816216,
+        "err3_median_m": 0.33469942624916466,
+        "err3_p90_m": 0.7475086365018995
+      },
+      "source_range_summary": {
+        "median_m": 4.180663824081421,
+        "p90_m": 4.219483995437622,
+        "max_m": 4.249656677246094
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-17 16:25:59.380000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 4,
+      "name": "az_90_d8_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260517_164558_az_90_d8_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260517_164558_az_90_d8_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\90_8_2.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.6624308185096375,
+            -5.129599384258442
+          ],
+          "north": [
+            -5.807890692826187,
+            -5.357758661374491
+          ],
+          "up": [
+            0.06039531409546078,
+            1.9858954764285457
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        8.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.22199048101902008,
+        "dy_median_m": -0.07573556900024414,
+        "dz_median_m": -0.03520077466964722,
+        "xy_median_m": 0.2533283977275197,
+        "xy_p90_m": 0.4044298063927652,
+        "err3_median_m": 0.2561179434769545,
+        "err3_p90_m": 0.40592735307701666
+      },
+      "source_range_summary": {
+        "median_m": 7.926647186279297,
+        "p90_m": 7.929308938980102,
+        "max_m": 7.933396339416504
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-17 16:45:59.175000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 5,
+      "name": "az_90_d8_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260517_164841_az_90_d8_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260517_164841_az_90_d8_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\90_8_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -6.086671333327168,
+            -4.8674224905645875
+          ],
+          "north": [
+            -5.949683269772728,
+            -5.0501393003578645
+          ],
+          "up": [
+            1.9585954281703917,
+            2.7680957568897635
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        8.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.03253545984625816,
+        "dy_median_m": 0.11945343017578125,
+        "dz_median_m": -0.24460601806640625,
+        "xy_median_m": 0.17323166220798988,
+        "xy_p90_m": 0.3212137914646942,
+        "err3_median_m": 0.307817719022533,
+        "err3_p90_m": 0.40482792634762343
+      },
+      "source_range_summary": {
+        "median_m": 8.12298583984375,
+        "p90_m": 8.251678085327148,
+        "max_m": 8.318033218383789
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-17 16:48:42.344000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4416,
+      "skip_rms": 0,
+      "skip_rtk_time": 5,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 6,
+      "name": "az_90_d12_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_155835_az_90_d12_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_155835_az_90_d12_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\90_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -7.707492956648574,
+            -7.482469951401251
+          ],
+          "north": [
+            -8.9867086344518,
+            -7.7891911046467985
+          ],
+          "up": [
+            2.0017894853644433,
+            2.9841906931228004
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        7.347880586115415e-16,
+        12.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.8019916415214539,
+        "dy_median_m": -0.4162712097167969,
+        "dz_median_m": 0.009852051734924316,
+        "xy_median_m": 0.9040162252170212,
+        "xy_p90_m": 0.9555440370094594,
+        "err3_median_m": 0.9040595914527768,
+        "err3_p90_m": 0.9556049603263816
+      },
+      "source_range_summary": {
+        "median_m": 11.615875720977783,
+        "p90_m": 11.647107601165771,
+        "max_m": 11.677041053771973
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 15:58:36.779000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 7,
+      "name": "az_90_d12_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_155953_az_90_d12_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_155953_az_90_d12_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\90_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -7.707492956648574,
+            -7.482469951401251
+          ],
+          "north": [
+            -8.9867086344518,
+            -7.7891911046467985
+          ],
+          "up": [
+            2.0017894853644433,
+            2.9841906931228004
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        7.347880586115415e-16,
+        12.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.3484482616186142,
+        "dy_median_m": -0.9161124229431152,
+        "dz_median_m": -0.030226945877075195,
+        "xy_median_m": 0.9810958772111829,
+        "xy_p90_m": 1.133323925141998,
+        "err3_median_m": 0.9817577068541214,
+        "err3_p90_m": 1.1337119318931559
+      },
+      "source_range_summary": {
+        "median_m": 11.090387344360352,
+        "p90_m": 11.204888916015625,
+        "max_m": 11.250340461730957
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 15:59:54.565000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 8,
+      "name": "az_180_d12_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_160407_az_180_d12_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_160407_az_180_d12_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\180_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -8.42857872609453,
+            -7.129451663937788
+          ],
+          "north": [
+            -10.13035240987069,
+            -8.583798938394022
+          ],
+          "up": [
+            -0.5382120087142418,
+            3.0145880001477665
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -12.0,
+        1.469576117223083e-15,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.03375720977783203,
+        "dy_median_m": -1.722632348537445,
+        "dz_median_m": 0.014657735824584961,
+        "xy_median_m": 1.7229717443530914,
+        "xy_p90_m": 1.8815153905420154,
+        "err3_median_m": 1.7230493053933476,
+        "err3_p90_m": 1.8815590528120738
+      },
+      "source_range_summary": {
+        "median_m": 12.156447887420654,
+        "p90_m": 12.303194522857666,
+        "max_m": 12.316380500793457
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 16:06:21.878000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 9,
+      "name": "az_180_d12_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_160725_az_180_d12_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_160725_az_180_d12_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\180_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -8.42857872609453,
+            -7.129451663937788
+          ],
+          "north": [
+            -10.13035240987069,
+            -8.583798938394022
+          ],
+          "up": [
+            -0.5382120087142418,
+            3.0145880001477665
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -12.0,
+        1.469576117223083e-15,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.3759174346923828,
+        "dy_median_m": -0.7160931825637817,
+        "dz_median_m": -0.008090496063232422,
+        "xy_median_m": 0.8494063522655615,
+        "xy_p90_m": 0.8888998683027365,
+        "err3_median_m": 0.8494936016880099,
+        "err3_p90_m": 0.8889299985672654
+      },
+      "source_range_summary": {
+        "median_m": 11.649951457977295,
+        "p90_m": 12.534174060821533,
+        "max_m": 12.622550964355469
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 16:07:26.748000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 10,
+      "name": "az_180_d8_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_160902_az_180_d8_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_160902_az_180_d8_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\180_8_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.424021477483862,
+            -4.736743474538623
+          ],
+          "north": [
+            -6.530630676293813,
+            -5.49552447496303
+          ],
+          "up": [
+            -0.5265050732905997,
+            3.0818955572858497
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -8.0,
+        9.797174820681343e-16,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.19555306434631348,
+        "dy_median_m": -0.7690941691398621,
+        "dz_median_m": 0.05575442314147949,
+        "xy_median_m": 0.8225257345284966,
+        "xy_p90_m": 1.0461471062500016,
+        "err3_median_m": 0.8306402293829612,
+        "err3_p90_m": 1.0473116980922523
+      },
+      "source_range_summary": {
+        "median_m": 7.868474245071411,
+        "p90_m": 8.019384098052978,
+        "max_m": 8.068099021911621
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 16:13:41.205000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 11,
+      "name": "az_180_d8_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_161414_az_180_d8_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_161414_az_180_d8_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\180_8_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.424021477483862,
+            -4.736743474538623
+          ],
+          "north": [
+            -6.530630676293813,
+            -5.49552447496303
+          ],
+          "up": [
+            -0.5265050732905997,
+            3.0818955572858497
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -8.0,
+        9.797174820681343e-16,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.16136789321899414,
+        "dy_median_m": -0.34726211428642273,
+        "dz_median_m": 0.058348894119262695,
+        "xy_median_m": 0.3990459440071725,
+        "xy_p90_m": 0.658689442691651,
+        "err3_median_m": 0.4026225080053286,
+        "err3_p90_m": 0.6606737394836149
+      },
+      "source_range_summary": {
+        "median_m": 7.843969821929932,
+        "p90_m": 7.945879888534546,
+        "max_m": 8.076082229614258
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 16:14:41.834000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 12,
+      "name": "az_180_d4_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_161703_az_180_d4_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_161703_az_180_d4_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\180_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.047525533618694,
+            -2.4017772149040733
+          ],
+          "north": [
+            -5.7112298372575,
+            -2.4326331691816216
+          ],
+          "up": [
+            -0.5409012370123439,
+            3.078398864254344
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -4.0,
+        4.898587410340671e-16,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.26673781871795654,
+        "dy_median_m": -0.012571503408253193,
+        "dz_median_m": 0.0671759843826294,
+        "xy_median_m": 0.2677304824607988,
+        "xy_p90_m": 0.3410398145191174,
+        "err3_median_m": 0.2754416847269775,
+        "err3_p90_m": 0.34796064421599604
+      },
+      "source_range_summary": {
+        "median_m": 3.7333333492279053,
+        "p90_m": 3.833586096763611,
+        "max_m": 3.8742716312408447
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 16:20:08.370000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 13,
+      "name": "az_180_d4_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260518_162102_az_180_d4_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260518_162102_az_180_d4_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\180_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.047525533618694,
+            -2.4017772149040733
+          ],
+          "north": [
+            -5.7112298372575,
+            -2.4326331691816216
+          ],
+          "up": [
+            -0.5409012370123439,
+            3.078398864254344
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        -4.0,
+        4.898587410340671e-16,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.2939702272415161,
+        "dy_median_m": -0.04810098186135292,
+        "dz_median_m": 0.04569733142852783,
+        "xy_median_m": 0.3402015577627905,
+        "xy_p90_m": 0.368554015500655,
+        "err3_median_m": 0.34327678613343277,
+        "err3_p90_m": 0.37200286774979613
+      },
+      "source_range_summary": {
+        "median_m": 3.707247734069824,
+        "p90_m": 3.7684401512145995,
+        "max_m": 3.7805657386779785
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-18 16:21:04.221000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 14,
+      "name": "az_-90_d12_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260531_115701_az_-90_d12_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_115701_az_-90_d12_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\-90_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -8.20041472668085,
+            -0.6119438632924997
+          ],
+          "north": [
+            -9.010481351731828,
+            0.34800451706536656
+          ],
+          "up": [
+            -1.2461000341803965,
+            2.7766910806439054
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        7.347880586115415e-16,
+        -12.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.5268077552318573,
+        "dy_median_m": 0.8527297973632812,
+        "dz_median_m": -0.1536121964454651,
+        "xy_median_m": 1.012165135994568,
+        "xy_p90_m": 1.1852809461516693,
+        "err3_median_m": 1.023226027594824,
+        "err3_p90_m": 1.1953397051692358
+      },
+      "source_range_summary": {
+        "median_m": 11.160722255706787,
+        "p90_m": 11.348649501800537,
+        "max_m": 11.371988296508789
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 12:31:18.650000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 15,
+      "name": "az_-90_d12_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260531_123224_az_-90_d12_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_123224_az_-90_d12_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\-90_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -8.20041472668085,
+            -0.6119438632924997
+          ],
+          "north": [
+            -9.010481351731828,
+            0.34800451706536656
+          ],
+          "up": [
+            -1.2461000341803965,
+            2.7766910806439054
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        7.347880586115415e-16,
+        -12.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 1.0039899349212646,
+        "dy_median_m": 2.2861552238464355,
+        "dz_median_m": -0.23796463012695312,
+        "xy_median_m": 2.483436389667965,
+        "xy_p90_m": 2.9913398756305836,
+        "err3_median_m": 2.494551363279451,
+        "err3_p90_m": 3.0006975383904204
+      },
+      "source_range_summary": {
+        "median_m": 9.762157440185547,
+        "p90_m": 10.367831707000732,
+        "max_m": 10.452338218688965
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 12:32:26.254000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 16,
+      "name": "az_-90_d8_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260531_161949_az_-90_d8_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_161949_az_-90_d8_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\-90_8_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.743259218314423,
+            0.24381073855540444
+          ],
+          "north": [
+            -6.0667532485746,
+            0.3972021703949189
+          ],
+          "up": [
+            -0.5633051755524549,
+            2.9659956164971306
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        4.898587410340671e-16,
+        -8.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.08239065855741501,
+        "dy_median_m": -0.07938146591186523,
+        "dz_median_m": -0.08963674306869507,
+        "xy_median_m": 0.1405239161627884,
+        "xy_p90_m": 0.2743720554502795,
+        "err3_median_m": 0.1680285020672842,
+        "err3_p90_m": 0.28864348640935744
+      },
+      "source_range_summary": {
+        "median_m": 8.080191135406494,
+        "p90_m": 8.128201770782471,
+        "max_m": 8.144315719604492
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:23:30.714000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 17,
+      "name": "az_-90_d8_h3_array_north_west_315",
+      "split": "test",
+      "wav": "real_uav_records\\20260531_162407_az_-90_d8_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_162407_az_-90_d8_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\-90_8_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.743259218314423,
+            0.24381073855540444
+          ],
+          "north": [
+            -6.0667532485746,
+            0.3972021703949189
+          ],
+          "up": [
+            -0.5633051755524549,
+            2.9659956164971306
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        4.898587410340671e-16,
+        -8.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.08575692772865295,
+        "dy_median_m": 0.47213220596313477,
+        "dz_median_m": -0.054767489433288574,
+        "xy_median_m": 0.4860158408867328,
+        "xy_p90_m": 0.6300829586779403,
+        "err3_median_m": 0.48893491619337237,
+        "err3_p90_m": 0.6321931150737337
+      },
+      "source_range_summary": {
+        "median_m": 7.5294106006622314,
+        "p90_m": 7.702842664718628,
+        "max_m": 7.780097961425781
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:24:32.390000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 18,
+      "name": "az_-90_d4_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260531_162816_az_-90_d4_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_162816_az_-90_d4_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\-90_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.2050157609093306,
+            -2.1979669069069185
+          ],
+          "north": [
+            -3.1211586726686154,
+            -1.9733194023658702
+          ],
+          "up": [
+            -0.5432008086259541,
+            3.027298986638707
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        -4.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.2915114462375641,
+        "dy_median_m": 0.07002031803131104,
+        "dz_median_m": -0.08110737800598145,
+        "xy_median_m": 0.32600671412758553,
+        "xy_p90_m": 0.45348779219974467,
+        "err3_median_m": 0.33588554394941217,
+        "err3_p90_m": 0.4596229460345969
+      },
+      "source_range_summary": {
+        "median_m": 3.9480855464935303,
+        "p90_m": 4.0943433284759525,
+        "max_m": 4.145689487457275
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:29:10.831000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 19,
+      "name": "az_-90_d4_h3_array_north_west_315",
+      "split": "test",
+      "wav": "real_uav_records\\20260531_162946_az_-90_d4_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_162946_az_-90_d4_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\-90_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.2050157609093306,
+            -2.1979669069069185
+          ],
+          "north": [
+            -3.1211586726686154,
+            -1.9733194023658702
+          ],
+          "up": [
+            -0.5432008086259541,
+            3.027298986638707
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        -4.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.39032919704914093,
+        "dy_median_m": 0.5200176239013672,
+        "dz_median_m": -0.0816112756729126,
+        "xy_median_m": 0.647381497117087,
+        "xy_p90_m": 0.8345682710928016,
+        "err3_median_m": 0.652408037097314,
+        "err3_p90_m": 0.8379656853400949
+      },
+      "source_range_summary": {
+        "median_m": 3.5148842334747314,
+        "p90_m": 3.7817750215530395,
+        "max_m": 3.938222646713257
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:30:19.201000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 20,
+      "name": "az_0_d4_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260531_163937_az_0_d4_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_163937_az_0_d4_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\0_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.4483737543159125,
+            -2.184870106871253
+          ],
+          "north": [
+            -3.435853601936892,
+            -1.7474313278495583
+          ],
+          "up": [
+            -0.5349008043619312,
+            2.8881988593552093
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        4.0,
+        0.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.13268828392028809,
+        "dy_median_m": -0.15099986642599106,
+        "dz_median_m": -0.1374831199645996,
+        "xy_median_m": 0.21331837336035298,
+        "xy_p90_m": 0.2832699503217853,
+        "err3_median_m": 0.2568347358683434,
+        "err3_p90_m": 0.3110075737736588
+      },
+      "source_range_summary": {
+        "median_m": 4.138043403625488,
+        "p90_m": 4.195268964767456,
+        "max_m": 4.242027759552002
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:39:38.396000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 21,
+      "name": "az_0_d4_h3_array_north_west_315",
+      "split": "val",
+      "wav": "real_uav_records\\20260531_164045_az_0_d4_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_164045_az_0_d4_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\0_4_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -3.4483737543159125,
+            -2.184870106871253
+          ],
+          "north": [
+            -3.435853601936892,
+            -1.7474313278495583
+          ],
+          "up": [
+            -0.5349008043619312,
+            2.8881988593552093
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        4.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.5030996799468994,
+        "dy_median_m": -0.49925597012043,
+        "dz_median_m": -0.14601194858551025,
+        "xy_median_m": 0.7189057880837348,
+        "xy_p90_m": 0.96322121054795,
+        "err3_median_m": 0.7316254063771145,
+        "err3_p90_m": 0.9750433956348278
+      },
+      "source_range_summary": {
+        "median_m": 3.536116600036621,
+        "p90_m": 3.707800102233887,
+        "max_m": 3.719726324081421
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:40:47.465000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 22,
+      "name": "az_0_d8_h2_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260531_165006_az_0_d8_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_165006_az_0_d8_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\0_8_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.604675562517877,
+            -1.5178219665442123
+          ],
+          "north": [
+            -6.185766211409886,
+            1.2484895551013935
+          ],
+          "up": [
+            -0.5527003045843945,
+            2.877495697695426
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        8.0,
+        0.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.08906936645507812,
+        "dy_median_m": 0.10334384441375732,
+        "dz_median_m": -0.00854569673538208,
+        "xy_median_m": 0.12245315568241806,
+        "xy_p90_m": 0.33980259100427873,
+        "err3_median_m": 0.12372877930244167,
+        "err3_p90_m": 0.3398886498336214
+      },
+      "source_range_summary": {
+        "median_m": 7.911025285720825,
+        "p90_m": 7.992846965789795,
+        "max_m": 8.021427154541016
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:53:43.229000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 23,
+      "name": "az_0_d8_h3_array_north_west_315",
+      "split": "val",
+      "wav": "real_uav_records\\20260531_165431_az_0_d8_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_165431_az_0_d8_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\0_8_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -5.604675562517877,
+            -1.5178219665442123
+          ],
+          "north": [
+            -6.185766211409886,
+            1.2484895551013935
+          ],
+          "up": [
+            -0.5527003045843945,
+            2.877495697695426
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        8.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.792914628982544,
+        "dy_median_m": -0.20423895120620728,
+        "dz_median_m": -0.14867711067199707,
+        "xy_median_m": 0.8262405128599982,
+        "xy_p90_m": 1.2450706821905007,
+        "err3_median_m": 0.8390246583366605,
+        "err3_p90_m": 1.2535735814665467
+      },
+      "source_range_summary": {
+        "median_m": 7.210827589035034,
+        "p90_m": 7.294033479690552,
+        "max_m": 7.399829387664795
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 16:55:05.425000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 24,
+      "name": "az_0_d12_h2_array_north_west_315",
+      "split": "val",
+      "wav": "real_uav_records\\20260531_165921_az_0_d12_h2_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_165921_az_0_d12_h2_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\0_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -7.990351248199966,
+            -7.3407943152954855
+          ],
+          "north": [
+            -9.900566899992707,
+            -8.252640542492104
+          ],
+          "up": [
+            -0.5240122235426143,
+            2.8626898988288954
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        2.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.17463970184326172,
+        "dy_median_m": 0.9957216382026672,
+        "dz_median_m": -0.174851655960083,
+        "xy_median_m": 1.008591172652384,
+        "xy_p90_m": 1.1175394101274696,
+        "err3_median_m": 1.0236555212404377,
+        "err3_p90_m": 1.1311775958664825
+      },
+      "source_range_summary": {
+        "median_m": 12.212186336517334,
+        "p90_m": 12.295452213287353,
+        "max_m": 12.33923625946045
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 17:03:05.614000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 25,
+      "name": "az_0_d12_h3_array_north_west_315",
+      "split": "train",
+      "wav": "real_uav_records\\20260531_170345_az_0_d12_h3_array_north_west_315.wav",
+      "audio_time_csv": "real_uav_records\\20260531_170345_az_0_d12_h3_array_north_west_315_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\0_12_2_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -7.990351248199966,
+            -7.3407943152954855
+          ],
+          "north": [
+            -9.900566899992707,
+            -8.252640542492104
+          ],
+          "up": [
+            -0.5240122235426143,
+            2.8626898988288954
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -0.4472084045410156,
+        "dy_median_m": 0.7610495686531067,
+        "dz_median_m": -0.1554718017578125,
+        "xy_median_m": 0.8887442457503648,
+        "xy_p90_m": 0.9677392139664108,
+        "err3_median_m": 0.9017339249555963,
+        "err3_p90_m": 0.97831559682743
+      },
+      "source_range_summary": {
+        "median_m": 11.579944133758545,
+        "p90_m": 11.691716766357422,
+        "max_m": 11.700188636779785
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 17:04:24.282000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 30.0,
+      "num_windows": 74,
+      "num_added_pair_samples": 4736,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 26,
+      "name": "random_val",
+      "split": "val",
+      "wav": "real_uav_records\\20260531_171548_random.wav",
+      "audio_time_csv": "real_uav_records\\20260531_171548_random_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\rtk_fixed_20260531_172213_random.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -8.948373664853102,
+            -0.07778861614950347
+          ],
+          "north": [
+            -13.013565164015844,
+            -4.246219282952104
+          ],
+          "up": [
+            -0.527505100130034,
+            2.084196134169907
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -4.004317283630371,
+        "dy_median_m": 1.4318032264709473,
+        "dz_median_m": -1.360391616821289,
+        "xy_median_m": 4.367735502470978,
+        "xy_p90_m": 7.413076873920759,
+        "err3_median_m": 4.656361507850332,
+        "err3_p90_m": 7.539662346112753
+      },
+      "source_range_summary": {
+        "median_m": 8.760156154632568,
+        "p90_m": 12.855122089385986,
+        "max_m": 13.362468719482422
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 17:22:38.075000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 27,
+      "name": "random_test",
+      "split": "test",
+      "wav": "real_uav_records\\20260531_172711_random.wav",
+      "audio_time_csv": "real_uav_records\\20260531_172711_random_audio_time.csv",
+      "rtk_csv": "rtk_csv_cleaned\\rtk_fixed_20260531_172802_random2.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454065462666662,
+          "lon_deg": 106.52689979616666,
+          "alt_m": 219.0806,
+          "source": "rtk_csv\\base.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -8.112913330251493,
+            -0.8520205871346739
+          ],
+          "north": [
+            -11.228908592956396,
+            0.03946171805176286
+          ],
+          "up": [
+            -0.6065003420586867,
+            2.799090990412589
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -3.5633630752563477,
+        "dy_median_m": 2.4009623527526855,
+        "dz_median_m": -1.0668108463287354,
+        "xy_median_m": 4.042728673339184,
+        "xy_p90_m": 6.326392282362452,
+        "err3_median_m": 4.391522352676732,
+        "err3_p90_m": 6.426794348644766
+      },
+      "source_range_summary": {
+        "median_m": 9.48600721359253,
+        "p90_m": 10.701494312286377,
+        "max_m": 11.04289436340332
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-05-31 17:32:27.694000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 28,
+      "name": "6_8_train_1",
+      "split": "train",
+      "wav": "real_uav_records\\20260608_154025_6_8_train_1.wav",
+      "audio_time_csv": "real_uav_records\\20260608_154025_6_8_train_1_audio_time.csv",
+      "rtk_csv": "rtk_csv\\train_1.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -15.838184877948663,
+            -4.074229480447484
+          ],
+          "north": [
+            -15.171345546443078,
+            -3.0916337086103156
+          ],
+          "up": [
+            -1.176607406021098,
+            2.9127844557864218
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 2.7885046005249023,
+        "dy_median_m": -1.7099345922470093,
+        "dz_median_m": -0.23511958122253418,
+        "xy_median_m": 5.759035099786706,
+        "xy_p90_m": 6.99453825651589,
+        "err3_median_m": 5.76037034419146,
+        "err3_p90_m": 6.997222238861622
+      },
+      "source_range_summary": {
+        "median_m": 15.392851829528809,
+        "p90_m": 18.479279708862304,
+        "max_m": 19.262310028076172
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 15:42:19.804000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 60.0,
+      "num_windows": 149,
+      "num_added_pair_samples": 9536,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 29,
+      "name": "6_8_train_2",
+      "split": "train",
+      "wav": "real_uav_records\\20260608_154711_6_8_train_2.wav",
+      "audio_time_csv": "real_uav_records\\20260608_154711_6_8_train_2_audio_time.csv",
+      "rtk_csv": "rtk_csv\\train_2.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -15.745066994596469,
+            -3.1216253015519637
+          ],
+          "north": [
+            -18.005172602736316,
+            -3.1334046694715134
+          ],
+          "up": [
+            -0.6190073081450156,
+            3.1353830117018635
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 0.7436370849609375,
+        "dy_median_m": 2.6041388511657715,
+        "dz_median_m": 0.03953909873962402,
+        "xy_median_m": 6.391355174291488,
+        "xy_p90_m": 8.739024901609953,
+        "err3_median_m": 6.391797106010958,
+        "err3_p90_m": 8.739885222951424
+      },
+      "source_range_summary": {
+        "median_m": 14.933432579040527,
+        "p90_m": 20.02894172668457,
+        "max_m": 21.0798282623291
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 15:47:51.874000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 60.0,
+      "num_windows": 149,
+      "num_added_pair_samples": 9536,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 30,
+      "name": "6_8_train_3",
+      "split": "train",
+      "wav": "real_uav_records\\20260608_155318_6_8_train_3.wav",
+      "audio_time_csv": "real_uav_records\\20260608_155318_6_8_train_3_audio_time.csv",
+      "rtk_csv": "rtk_csv\\train_3.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -15.513981270146504,
+            -3.8913935736423695
+          ],
+          "north": [
+            -20.61067323797855,
+            -0.8142046528174376
+          ],
+          "up": [
+            -0.7566240241952872,
+            3.2221616327853764
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        -4.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 1.2376013398170471,
+        "dy_median_m": -11.866133689880371,
+        "dz_median_m": -0.11802864074707031,
+        "xy_median_m": 13.579528724287094,
+        "xy_p90_m": 18.26745697053318,
+        "err3_median_m": 13.580444832842321,
+        "err3_p90_m": 18.26801411929318
+      },
+      "source_range_summary": {
+        "median_m": 17.325161933898926,
+        "p90_m": 21.970588302612306,
+        "max_m": 22.612773895263672
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 15:54:21.769000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 31,
+      "name": "6_8_train_4",
+      "split": "train",
+      "wav": "real_uav_records\\20260608_155834_6_8_train_4.wav",
+      "audio_time_csv": "real_uav_records\\20260608_155834_6_8_train_4_audio_time.csv",
+      "rtk_csv": "rtk_csv\\train_4.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -16.721553012558473,
+            -4.977051357224707
+          ],
+          "north": [
+            -15.159324694956283,
+            -3.42454318241667
+          ],
+          "up": [
+            -0.5189110312578477,
+            3.57888043542397
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        -4.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -2.13541316986084,
+        "dy_median_m": -9.818971157073975,
+        "dz_median_m": 0.36700761318206787,
+        "xy_median_m": 10.759377543408458,
+        "xy_p90_m": 14.459365001157662,
+        "err3_median_m": 10.764593808771401,
+        "err3_p90_m": 14.462603122261017
+      },
+      "source_range_summary": {
+        "median_m": 14.517173767089844,
+        "p90_m": 18.2385612487793,
+        "max_m": 19.263761520385742
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 15:58:35.958000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 32,
+      "name": "6_8_train_5",
+      "split": "train",
+      "wav": "real_uav_records\\20260608_164326_6_8_train_5.wav",
+      "audio_time_csv": "real_uav_records\\20260608_164326_6_8_train_5_audio_time.csv",
+      "rtk_csv": "rtk_csv\\train_5.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": 135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -12.064063959325196,
+            -6.978331237705607
+          ],
+          "north": [
+            -9.777525009753344,
+            -2.852888117180025
+          ],
+          "up": [
+            -0.531009562457315,
+            2.9625850283971236
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        7.347880586115415e-16,
+        12.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 2.932314395904541,
+        "dy_median_m": -0.9019746780395508,
+        "dz_median_m": -0.27237892150878906,
+        "xy_median_m": 3.1660121563037245,
+        "xy_p90_m": 5.201600207828058,
+        "err3_median_m": 3.1736612647878717,
+        "err3_p90_m": 5.203337056389796
+      },
+      "source_range_summary": {
+        "median_m": 11.376158714294434,
+        "p90_m": 13.990945625305176,
+        "max_m": 14.402721405029297
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 16:58:40.328000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 60.0,
+      "num_windows": 149,
+      "num_added_pair_samples": 9536,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 33,
+      "name": "6_8_val_1",
+      "split": "val",
+      "wav": "real_uav_records\\20260608_161059_6_8_val_1.wav",
+      "audio_time_csv": "real_uav_records\\20260608_161059_6_8_val_1_audio_time.csv",
+      "rtk_csv": "rtk_csv\\val_1.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -16.415048667019665,
+            -6.34484860251175
+          ],
+          "north": [
+            -15.158229243393782,
+            -0.5589413557284629
+          ],
+          "up": [
+            -0.5157081994747792,
+            2.6238748039616984
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        -4.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -2.2519428730010986,
+        "dy_median_m": -8.491697788238525,
+        "dz_median_m": -0.5359760522842407,
+        "xy_median_m": 8.991793519867255,
+        "xy_p90_m": 13.374206688403563,
+        "err3_median_m": 9.002700043708362,
+        "err3_p90_m": 13.38055148688342
+      },
+      "source_range_summary": {
+        "median_m": 12.77812910079956,
+        "p90_m": 17.102635002136232,
+        "max_m": 18.555376052856445
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 16:13:29.015000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 34,
+      "name": "6_8_val_2",
+      "split": "val",
+      "wav": "real_uav_records\\20260608_162341_6_8_val_2.wav",
+      "audio_time_csv": "real_uav_records\\20260608_162341_6_8_val_2_audio_time.csv",
+      "rtk_csv": "rtk_csv\\val_2.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -14.119125223072253,
+            -2.5446061520778422
+          ],
+          "north": [
+            -20.66517421371084,
+            -3.19950793232499
+          ],
+          "up": [
+            -0.5079148295733229,
+            3.0572666828864468
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 1.9689249992370605,
+        "dy_median_m": 1.6212244629859924,
+        "dz_median_m": -0.17374801635742188,
+        "xy_median_m": 4.807581583397451,
+        "xy_p90_m": 10.482927294167256,
+        "err3_median_m": 4.813239326444749,
+        "err3_p90_m": 10.482931951084137
+      },
+      "source_range_summary": {
+        "median_m": 14.272449016571045,
+        "p90_m": 19.70126934051514,
+        "max_m": 21.81903648376465
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 16:24:23.856000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 35,
+      "name": "6_8_test_1",
+      "split": "test",
+      "wav": "real_uav_records\\20260608_161609_6_8_test_1.wav",
+      "audio_time_csv": "real_uav_records\\20260608_161609_6_8_test_1_audio_time.csv",
+      "rtk_csv": "rtk_csv\\test_1.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -45.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -12.739986004940508,
+            -1.967104389770932
+          ],
+          "north": [
+            -20.34026419190008,
+            0.4277807049294816
+          ],
+          "up": [
+            -0.5763084616501869,
+            2.8936691096791556
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        2.4492937051703357e-16,
+        -4.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": -2.398165464401245,
+        "dy_median_m": -7.236443519592285,
+        "dz_median_m": -0.42956554889678955,
+        "xy_median_m": 8.122832314775852,
+        "xy_p90_m": 15.543077398626902,
+        "err3_median_m": 8.132408065101298,
+        "err3_p90_m": 15.543979261890561
+      },
+      "source_range_summary": {
+        "median_m": 11.817471981048584,
+        "p90_m": 18.738442039489748,
+        "max_m": 20.504125595092773
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 16:17:55.432000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    },
+    {
+      "file_index": 36,
+      "name": "6_8_test_2",
+      "split": "test",
+      "wav": "real_uav_records\\20260608_162734_6_8_test_2.wav",
+      "audio_time_csv": "real_uav_records\\20260608_162734_6_8_test_2_audio_time.csv",
+      "rtk_csv": "rtk_csv\\test_2.csv",
+      "rtk_coord_used": "nmea",
+      "array_x_axis_enu_deg": -135.0,
+      "coord_info": {
+        "rtk_coord_used": "nmea",
+        "array_center": {
+          "type": "geodetic",
+          "lat_deg": 29.454389106500003,
+          "lon_deg": 106.5262497105,
+          "alt_m": 217.0097,
+          "source": "rtk_csv\\base_6_8.csv"
+        },
+        "enu_range_m": {
+          "east": [
+            -13.132925073448929,
+            -0.9176479827695166
+          ],
+          "north": [
+            -19.65665215759142,
+            -3.6346936560427374
+          ],
+          "up": [
+            -0.5402170702647525,
+            3.984790670432922
+          ]
+        }
+      },
+      "source_offset_array_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "expected_source_xyz_m": [
+        12.0,
+        0.0,
+        3.0
+      ],
+      "expected_error_summary": {
+        "dx_median_m": 1.305309772491455,
+        "dy_median_m": 1.2285509705543518,
+        "dz_median_m": 0.16754412651062012,
+        "xy_median_m": 4.574298145137962,
+        "xy_p90_m": 11.445304290161149,
+        "err3_median_m": 4.606292416953472,
+        "err3_p90_m": 11.454148464206558
+      },
+      "source_range_summary": {
+        "median_m": 13.413340091705322,
+        "p90_m": 19.619428062438963,
+        "max_m": 20.470495223999023
+      },
+      "fs_in": 48000,
+      "fs_proc": 16000,
+      "audio_t0": "2026-06-08 16:28:23.788000",
+      "crop_start_sec": 0.0,
+      "crop_end_sec": 90.0,
+      "num_windows": 224,
+      "num_added_pair_samples": 14336,
+      "skip_rms": 0,
+      "skip_rtk_time": 0,
+      "skip_source_range": 0,
+      "skip_lag_range": 0
+    }
+  ],
+  "npz_keys": [
+    "X_gcc",
+    "y_class",
+    "y_soft",
+    "y_lag_float",
+    "y_reliability",
+    "pair_index",
+    "file_index",
+    "win_start_sample",
+    "win_center_sec",
+    "win_center_pc_time",
+    "source_xyz_m",
+    "rtk_xyz_array_m",
+    "expected_source_xyz_m",
+    "source_minus_expected_xyz_m",
+    "az_el_deg"
+  ],
+  "usage_note": "source_xyz_m 直接来自 UAV RTK 相对阵列中心的位置，可叠加 source_offset_array_m。"
+}

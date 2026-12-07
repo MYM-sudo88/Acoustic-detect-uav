@@ -1,0 +1,50 @@
+{
+  "raw_audio": {
+    "path": "audio_32ch_pcm16.wav",
+    "exists": true,
+    "channels": 32,
+    "sample_rate": 48000,
+    "sample_width_bytes": 2,
+    "sample_frames": 6197041,
+    "duration_s": 129.10502083333333,
+    "size_bytes": 396610668,
+    "error": null
+  },
+  "calibration": {
+    "array_to_camera_translation_m": {
+      "dx": 0,
+      "dy": 0.32,
+      "dz": -0.46
+    },
+    "array_to_camera_rotation_deg": {
+      "roll": 0.0,
+      "pitch": 0.0,
+      "yaw": 0.0
+    },
+    "array_coordinate_convention": "+X right, +Y down, +Z array-0deg forward",
+    "extrinsics_reference": "gimbal yaw=0deg, pitch=0deg; camera optical axis parallel to array 0deg",
+    "camera": {
+      "image_width": 3840,
+      "image_height": 2160,
+      "fx": 4174.688427455119,
+      "fy": 4120.51547168382,
+      "cx": 2011.9854971250375,
+      "cy": 1014.0702277766395,
+      "distortion": [
+        -0.27809297310886916,
+        0.3534702537032854,
+        0.003970330506201436,
+        0.004671448929584958,
+        -0.2965277456077527
+      ]
+    },
+    "gimbal": {
+      "yaw_zero_deg": 0.0,
+      "pitch_zero_deg": 0.0,
+      "yaw_sign": 1.0,
+      "pitch_sign": 1.0
+    },
+    "notes": "Camera/gimbal center is 0.30 m below and 0.50 m forward of the array center. Zero-position optical axis is assumed parallel to array 0 deg."
+  },
+  "release_note": "Subset of session metadata; camera endpoints, commands and process logs omitted."
+}

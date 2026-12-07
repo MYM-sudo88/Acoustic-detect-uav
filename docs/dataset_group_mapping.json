@@ -1,0 +1,23 @@
+{
+  "D1": {
+    "paper": "fixed only",
+    "script": "D1",
+    "n_train_pair_samples": 99136
+  },
+  "D2": {
+    "paper": "flight only",
+    "script": "D2",
+    "n_train_pair_samples": 57280
+  },
+  "D3": {
+    "paper": "equal-size mixed",
+    "script": "D4",
+    "n_train_pair_samples": 57280
+  },
+  "D4": {
+    "paper": "full mixed / M6",
+    "script": "original M6 full dataset",
+    "n_train_pair_samples": 156416
+  },
+  "note": "Do not rename files silently: legacy D4 paths refer to the equal-size mixed control, NOT paper D4."
+}

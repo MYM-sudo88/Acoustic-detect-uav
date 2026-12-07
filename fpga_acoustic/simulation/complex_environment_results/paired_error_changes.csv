@@ -1,0 +1,37 @@
+﻿experiment,method,condition,n_paired,mean_doa_error_change_deg,ci95_low_deg,ci95_high_deg
+multipath,tdoa_gcc_phat,early_drr_10,50,-0.434742536,-1.63889605,0.198068994
+multipath,tdoa_gcc_phat,early_drr_5,50,0.521609069,-1.226940427,2.201066653
+multipath,tdoa_gcc_phat,early_drr_0,50,3.030102604,0.8155683,5.257438852
+multipath,tdoa_gcc_phat,room_rt60_0.5,50,-0.414808256,-1.531446145,0.186946646
+multipath,tdoa_gcc_phat,room_rt60_0.7,50,0.101570641,-1.528328706,1.766748317
+multipath,srp_phat,early_drr_10,50,-0.031391689,-0.155918349,0.070388655
+multipath,srp_phat,early_drr_5,50,0.063392893,-0.080667479,0.180365119
+multipath,srp_phat,early_drr_0,50,1.203166018,1.035482029,1.343736867
+multipath,srp_phat,room_rt60_0.5,50,0.03847677,0.001942996,0.084176209
+multipath,srp_phat,room_rt60_0.7,50,0.020692393,-0.012509799,0.056288669
+multipath,cnn_srp_phat,early_drr_10,50,-0.006859672,-0.013539545,5.03E-05
+multipath,cnn_srp_phat,early_drr_5,50,-0.042121898,-0.055443387,-0.02916721
+multipath,cnn_srp_phat,early_drr_0,50,0.820086172,0.80121045,0.83965053
+multipath,cnn_srp_phat,room_rt60_0.5,50,-0.011340688,-0.019095575,-0.003255848
+multipath,cnn_srp_phat,room_rt60_0.7,50,-0.008052103,-0.013095086,-0.002942957
+multipath,ico_doa,early_drr_10,50,-0.016 ,-0.066 ,0.040 
+multipath,ico_doa,early_drr_5,50,0.023 ,-0.053 ,0.101 
+multipath,ico_doa,early_drr_0,50,1.631 ,1.477 ,1.786 
+multipath,ico_doa,room_rt60_0.5,50,0.022 ,-0.065 ,0.113 
+multipath,ico_doa,room_rt60_0.7,50,0.004 ,-0.078 ,0.092 
+doppler,tdoa_gcc_phat,radial_-10,50,1.158763226,-0.013862669,2.895971917
+doppler,tdoa_gcc_phat,radial_-5,50,0.566519658,-0.087857085,1.756165265
+doppler,tdoa_gcc_phat,radial_+5,50,1.773767818,0.125855428,3.945473005
+doppler,tdoa_gcc_phat,radial_+10,50,0.628077638,-0.00781528,1.826884158
+doppler,srp_phat,radial_-10,50,0.028181646,-0.071175535,0.129355874
+doppler,srp_phat,radial_-5,50,-0.068883918,-0.185875954,0.051892413
+doppler,srp_phat,radial_+5,50,-0.027031764,-0.134551112,0.078695769
+doppler,srp_phat,radial_+10,50,-0.007494323,-0.096218785,0.078194685
+doppler,cnn_srp_phat,radial_-10,50,-0.009689222,-0.02489961,0.00505023
+doppler,cnn_srp_phat,radial_-5,50,0.001000911,-0.022110857,0.030095325
+doppler,cnn_srp_phat,radial_+5,50,0.002350301,-0.018163096,0.023053209
+doppler,cnn_srp_phat,radial_+10,50,-0.012978428,-0.026842375,0.000275622
+doppler,ico_doa,radial_-10,50,0.130 ,0.001 ,0.255 
+doppler,ico_doa,radial_-5,50,0.037 ,-0.082 ,0.152 
+doppler,ico_doa,radial_+5,50,0.036 ,-0.088 ,0.169 
+doppler,ico_doa,radial_+10,50,-0.043 ,-0.151 ,0.067 

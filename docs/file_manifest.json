@@ -1,0 +1,1917 @@
+[
+  {
+    "path": ".gitattributes",
+    "bytes": 175,
+    "sha256": "5a95031aca58bc0b63d64a11f107ee0dca3010644d4b1819b57f20d83276eaf9"
+  },
+  {
+    "path": ".gitignore",
+    "bytes": 368,
+    "sha256": "07066a899ac85f5c22bdd2b4f7f6eec52308a9de4253f831b831acabcff3c8d5"
+  },
+  {
+    "path": "CITATION.cff",
+    "bytes": 601,
+    "sha256": "93274399ad4bac2f2e9e73ac8bdc529698c2099b2e25bc6096343a64bd28c1cc"
+  },
+  {
+    "path": "data/hhxx_4_analysis_windows/part_01.wav",
+    "bytes": 6144044,
+    "sha256": "3dfc39f4582bccee70c23cdcbe5af25fc93908a95c61b577f1e9a729f8058da6"
+  },
+  {
+    "path": "data/hhxx_4_analysis_windows/part_02.wav",
+    "bytes": 3072044,
+    "sha256": "b9f1f77836f69525b2d1363d3a0227ee19df4f30d11ad0a1ac4de36b794ead20"
+  },
+  {
+    "path": "data/hhxx_4_analysis_windows/part_03.wav",
+    "bytes": 15360044,
+    "sha256": "6ef54aaaf7423936a2a01c18e78e5050146479809210877ad9332f42cd8b5557"
+  },
+  {
+    "path": "data/hhxx_4_analysis_windows/parts.json",
+    "bytes": 799,
+    "sha256": "4f4ce2d084aafc6f6a1c11fbd9bf9b8bc21bc6e483391519b84cad80350d1633"
+  },
+  {
+    "path": "data/sync_session/12_2_1/12_2_1.csv",
+    "bytes": 50583,
+    "sha256": "0bb9bab9f8ad0b83cc19d785c5c68f07c2f9ea6b28d450b7edf2ff17c4154bfa"
+  },
+  {
+    "path": "data/sync_session/12_2_1/acoustic_cnn_srp_phat.csv",
+    "bytes": 31379,
+    "sha256": "79f4eb5d03c8711dbdebe603d19853a1fe7196466843391def3172c6c1dff94b"
+  },
+  {
+    "path": "data/sync_session/12_2_1/audio_32ch_time.csv",
+    "bytes": 1151511,
+    "sha256": "5d58a3ba528f800e27cc87196d3bfc3615880db80c51b0fffc05be84c54dc3f1"
+  },
+  {
+    "path": "data/sync_session/12_2_1/frames.csv",
+    "bytes": 520088,
+    "sha256": "4483ea05201e61fb816dd076dc44af5562241266e1fc68915fbefa8ea513d26f"
+  },
+  {
+    "path": "data/sync_session/12_2_1/gimbal.csv",
+    "bytes": 371114,
+    "sha256": "f1c4caaca594133b64d2ace4c6693302bec1e39a103f444b7915e4409ab7309a"
+  },
+  {
+    "path": "data/sync_session/12_2_1/session.json",
+    "bytes": 1485,
+    "sha256": "d0ec9738974371bf7e3b73f377dc08f750b9407dd482173fc49c05768978f961"
+  },
+  {
+    "path": "data/sync_session/basic/camera_12_2.csv",
+    "bytes": 5892,
+    "sha256": "d49abb96c789d5f0e852345a291723f8f42cad5bc0c46664875998a528c7c308"
+  },
+  {
+    "path": "data/sync_session/basic/microphone_12_2.csv",
+    "bytes": 6419,
+    "sha256": "ace8e56d240ed92b973db379e1d83b39c905fdceaea592f3e0563a728191b561"
+  },
+  {
+    "path": "docs/DATA_AND_MODELS.md",
+    "bytes": 4660,
+    "sha256": "a31c22c681acbee3f4b542832bc438de9fab90762b2f623e15263a0798318de8"
+  },
+  {
+    "path": "docs/dataset_group_mapping.json",
+    "bytes": 555,
+    "sha256": "86ec7d488dcf6eac128b9c91edec362738ed6c85f9108f848643b7aa2934ccd6"
+  },
+  {
+    "path": "docs/EXPERIMENTS.md",
+    "bytes": 6162,
+    "sha256": "b2b26bb60cfb651a8f24fae9f1d6f77dbc6ea0405ceae72fe1f2b231f64c898b"
+  },
+  {
+    "path": "docs/model_register.json",
+    "bytes": 4199,
+    "sha256": "da1af2a2730158279f10eafe7716e8401c1f6c8c1b6f83c5b1eece9743191cf2"
+  },
+  {
+    "path": "docs/portability_changes.json",
+    "bytes": 3064,
+    "sha256": "eda96d15a228781bcda698fafd516c0cb3a008386b2a088d56461dacb890afc0"
+  },
+  {
+    "path": "docs/release_scope.json",
+    "bytes": 584,
+    "sha256": "e7942f2a84a9e823b20186f1598d5687b5c78290a1407fcbbe8bdd2895f20966"
+  },
+  {
+    "path": "docs/source_files.json",
+    "bytes": 104788,
+    "sha256": "77e8ee5dab3673f543bc23545c4de48e5359b06ef8048ec8b1720d4f82af8b8f"
+  },
+  {
+    "path": "docs/VALIDATION.md",
+    "bytes": 1977,
+    "sha256": "3287eee224106fa9cc7185a3811ed24a825a9ee6758d7b4009bc33bd269e49c6"
+  },
+  {
+    "path": "fpga_acoustic/array_channel_map.py",
+    "bytes": 1458,
+    "sha256": "afccde0daec6a5bd323d75da05eb17b1860dab67bc524463f8edd7f2bf7a9583"
+  },
+  {
+    "path": "fpga_acoustic/cnn_srp_realtime_real_rtk_5_31.py",
+    "bytes": 4186,
+    "sha256": "29b2a6fbacf4f85d3879f0f789bcdde1c822a2a5fb7ce031eeba9e9f84a2550f"
+  },
+  {
+    "path": "fpga_acoustic/cnn_srp_realtime_real_rtk_optimized.py",
+    "bytes": 10345,
+    "sha256": "151311a9481549424193aa9fc4c42173ea683a7afc98df8f18503d1dc45fc8b9"
+  },
+  {
+    "path": "fpga_acoustic/models_cnn-srp-phat/tdoa_cnn.pt",
+    "bytes": 6839086,
+    "sha256": "6c55b838d6596ae2bbfc1c46fd8a7775942b7b88a21a5dbb901e10ad8f72594f"
+  },
+  {
+    "path": "fpga_acoustic/models_cnn-srp-phat/tdoa_cnn_norm.npz",
+    "bytes": 10021,
+    "sha256": "8501752932955a97856acdb41f8eb8d7964a3277221e9ac8ee355105c98cc5fa"
+  },
+  {
+    "path": "fpga_acoustic/models_cnn-srp-phat/tdoa_cnn_report.json",
+    "bytes": 13166,
+    "sha256": "8e0d2f9ce7ef25b7d8534cf9e52153febf66a6805b3543690de7e4ac4f17ea31"
+  },
+  {
+    "path": "fpga_acoustic/network_12_2_1.csv",
+    "bytes": 57206,
+    "sha256": "30e0bebd52081b7ef455299396af7cb45e05c89b938e713256787b3bf8c840ed"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/__init__.py",
+    "bytes": 73,
+    "sha256": "56f8221de75fd3cd5a17ea127675493ffb5125a3e3d54c0cbc275e7666991b7d"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/app.py",
+    "bytes": 38302,
+    "sha256": "fd634d505d8b9caaa9ec6e5d3721ee3608898c8d996d7a699f322e76ade03f6b"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/config.py",
+    "bytes": 10290,
+    "sha256": "2408bdd3b19b24b9f64aef87deb16950b7825d264972ad542a8bdc952b5b9498"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/detector.py",
+    "bytes": 13182,
+    "sha256": "e92e86cd3029bfafa0f9874b1215892540965b5bccfbdf6f9eb526c68efda0da"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/dual_app.py",
+    "bytes": 27762,
+    "sha256": "c8512ba0b74e56321b3aba58275a04411abed91e8fa23f38d200ed62e12e3103"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/geometry.py",
+    "bytes": 1604,
+    "sha256": "cfcad485c1ab18e04a80f45a97ea0a227254d6a82b54bb3b99e99f6e6e78711e"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/io_ftdi.py",
+    "bytes": 4794,
+    "sha256": "9b28d7c117055967386815cbd02cd441faeb6ceae3450af974773957c62a69f7"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/localizer.py",
+    "bytes": 39323,
+    "sha256": "f1029013dbe3418db741c264f60467e29a55211c85328683940ad8a37b4b5628"
+  },
+  {
+    "path": "fpga_acoustic/realtime_srp_refactor/utils.py",
+    "bytes": 4080,
+    "sha256": "7bfcd5ead7bacbcf197f76bded1adaa794fcd44211c10d9df2315026ba343548"
+  },
+  {
+    "path": "fpga_acoustic/record_32ch.py",
+    "bytes": 5662,
+    "sha256": "0f38fcd9c85153a8e4876f55c85558b24538b3d12827f27347437dc094cb4366"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/add_6_8_to_cleaned_manifest.py",
+    "bytes": 2817,
+    "sha256": "8b6fc67e8b781f0dfedbe13afec5a49efeab69f172e56186a0aaf78d8b1f0c5a"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/build_real_rtk_absolute_cnn_tdoa_dataset.py",
+    "bytes": 55435,
+    "sha256": "4f18db7e1f34d46ac43862f85535cad0b4a8429c2ae851287aab6ef10b733402"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/build_real_rtk_compensated_cnn_tdoa_dataset.py",
+    "bytes": 48568,
+    "sha256": "1178ad90432e44ce5891da6164240ae8106a36e24eb57686349c1579f6b5881b"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/calibrate_outer_ring_channel_delays.py",
+    "bytes": 26563,
+    "sha256": "539da923a9dffa90824503e8030c6fbafcacda8ab959244323edfb51eefcf26c"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/check_rtk_vs_theoretical_position.py",
+    "bytes": 25520,
+    "sha256": "56a4e33234cba0f3be2264cb84284cdcae04b74dfbd1bf9616bf1cbc197e1ad8"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/clean_rtk_csv.py",
+    "bytes": 17938,
+    "sha256": "ae176a936755d70d503bcb4fe77e6d2f07172d9b85fc2b102b61387089f929f1"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/evaluate_real_rtk_tdoa_cnn.py",
+    "bytes": 31352,
+    "sha256": "d1e0742aaab598efad6e14c050b12eaf83fadd387c6720abb7e28c51b044b604"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/examples_pair_features/dataset_meta.json",
+    "bytes": 82193,
+    "sha256": "6d89387f239fe4a41097a0bb514f5d3340f7afaecb871902181fa39a561b1bdc"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/examples_pair_features/pair_geom.npy",
+    "bytes": 6528,
+    "sha256": "4411f76f32fb897a9b918ff2685cae767a9586faf1b05d1330e1dd4990b905ea"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/examples_pair_features/pairs.npy",
+    "bytes": 2048,
+    "sha256": "a9d192d4881e786705974711cc5533d01804615dbb6a51b6e7c6e7f87b88f817"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/examples_pair_features/subset_provenance.json",
+    "bytes": 7544,
+    "sha256": "cb72474640bacc2ada0ed4264cb9f9007cdb61b563d41b3db14c431a07a3666a"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/examples_pair_features/test_000.npz",
+    "bytes": 268870,
+    "sha256": "89178fdf15149258489562bc1777141fb3bf472b9c420349fdaa3f796ddc54a0"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/examples_pair_features/train_000.npz",
+    "bytes": 531901,
+    "sha256": "6cd20b8a463adf4841fb2be14d021b890984e2077a70335c9fe431b8f0256159"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/examples_pair_features/val_000.npz",
+    "bytes": 269033,
+    "sha256": "11588feda67817b1f2b56f140bfa3ec515490daa3db3b8b18db7e9db7aacca4a"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D1/ablation_definition.json",
+    "bytes": 90893,
+    "sha256": "113143a76ef04d88b9b9c9f525c9775bc49e0da59ce417b257e623ef91bf6aec"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D1/ablation_training_summary.csv",
+    "bytes": 504,
+    "sha256": "5047b58f1e2040cf7291d32a4124dfd28bc64003ea0df3372743d0ee41cb58d4"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D1/M6/tdoa_cnn.pt",
+    "bytes": 6839342,
+    "sha256": "573e5af07774cb8cb4b332cb68f47a8eba9314d9e913807287a713a7f5df1e11"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D1/M6/tdoa_cnn_norm.npz",
+    "bytes": 9903,
+    "sha256": "b05c64418538bb70502fdcfb9e2ee096d64eb62786b9b030d854bac3fa9a5cf2"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D1/M6/tdoa_cnn_report.json",
+    "bytes": 8630,
+    "sha256": "c1dd5548dac9cf6e1272730104365077a9bd8f974c73f90018e673f3cf4126a8"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D2/ablation_definition.json",
+    "bytes": 90698,
+    "sha256": "c70a6d6b59d8fb7394078205733b3f4c9854dfe6aa6cdabd1cde028b715cea8c"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D2/ablation_training_summary.csv",
+    "bytes": 503,
+    "sha256": "13f6227c14af19d3a6e0d26c757e3d47d52f57e0828f7015357dc4721d6184d3"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D2/M6/tdoa_cnn.pt",
+    "bytes": 6839342,
+    "sha256": "08b0a3209f30f21d0fb9e279937237370090642291730ce7ca261035a04acf9b"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D2/M6/tdoa_cnn_norm.npz",
+    "bytes": 9864,
+    "sha256": "16ff9ae08c093dc04cd32e5a1385a3c62312df4cb3ef416a9805ce3390010b79"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D2/M6/tdoa_cnn_report.json",
+    "bytes": 13002,
+    "sha256": "302bdbb710beb19e008c5231ad34f394313d19a4a9be3f82c7f90563db4e7678"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D4/ablation_definition.json",
+    "bytes": 91374,
+    "sha256": "40e6ee346ce96060817455d1c1fbbd04c62267788289efd2e0e489ae570fa8aa"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D4/ablation_training_summary.csv",
+    "bytes": 503,
+    "sha256": "3633bd7ab7b82d3db12368c6522aee0342c03ce4c0e7a1634e4ef03fe2c699c4"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D4/M6/tdoa_cnn.pt",
+    "bytes": 6839342,
+    "sha256": "0f63f51e9d34d27784c5f62f5c362ea9e6c101958fcab5a74df3f9c8de8e9591"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D4/M6/tdoa_cnn_norm.npz",
+    "bytes": 9862,
+    "sha256": "ef700fa79e5a4486eeceb07eeb9af9d79ed70c6bfbbac1d451c7a1bfcd02ac07"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/D4/M6/tdoa_cnn_report.json",
+    "bytes": 8628,
+    "sha256": "e65fc0f6ad85d150a79923f2f10dc4966fa01419f0fad77c161f7cbfdb2e3a3c"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/full32_test_6_8_test_1_2/ablation_doa_by_file.csv",
+    "bytes": 1337,
+    "sha256": "050d1f785aae1f74a8e8eabcf6e6e6cd827abb8281562bfe7c4cf140c20c9379"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/full32_test_6_8_test_1_2/ablation_doa_predictions.csv",
+    "bytes": 317695,
+    "sha256": "7544938e3fff467cbfb4723a777aa777c6d80be20a720505105f4deaa551df2c"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/full32_test_6_8_test_1_2/ablation_doa_report.json",
+    "bytes": 10036,
+    "sha256": "b358814feb3e6a3475cb60a9306e84c58ddc8eb86ecb0934958de03f3efdfa9e"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_flight_ablation_m6/full32_test_6_8_test_1_2/ablation_doa_summary.csv",
+    "bytes": 405,
+    "sha256": "3f84f9f41a4bbeb3d34d6c7236cb1f727edf987200cbc612568168512c00bc4e"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_point_rtk_manifest.json",
+    "bytes": 29998,
+    "sha256": "c24f9ab4b1ba9db004e52017a89b109f1189cc0bc654754f1db369a92f0ee254"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_point_rtk_manifest_cleaned.json",
+    "bytes": 23212,
+    "sha256": "05ddcec56679f3d5898b86edc939e2c5670ac6ec7b85c19a14e45ce2d1650519"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_point_rtk_manifest_cleaned_6_8.json",
+    "bytes": 30482,
+    "sha256": "818ab6eb317bb486c6152ab1a34cc273d016166f9437780c4fb7e4ada9c9ae58"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/fixed_point_rtk_manifest_cleaned_6_8_resplit.json",
+    "bytes": 30474,
+    "sha256": "f1f7f72992b10911749949ca58b760a622336868853b5d6bd444b13bd738dc55"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/ablation_definition.json",
+    "bytes": 89568,
+    "sha256": "be8c386750f017f7c561d31cbb9f1bc6eba779534f36200966f223c88d1151c4"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/ablation_training_summary.csv",
+    "bytes": 1070,
+    "sha256": "a228ab7556a303a15593bfb74211df47a60722e0ff73d7656b58eb4dd4100de8"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat005/ablation_doa_by_file.csv",
+    "bytes": 572,
+    "sha256": "0ac91eea942c7811b7890201c37e88b88c0d8ba785894e194329b08ec2458014"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat005/ablation_doa_predictions.csv",
+    "bytes": 109435,
+    "sha256": "664b890079a1f1d25b188855d944d5916ca5e924d5ce47ce4f12a2393465c3e6"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat005/ablation_doa_report.json",
+    "bytes": 6197,
+    "sha256": "961a7723e482717035ab445991621b1a3e4b0f23789f810998996e6ddd8cb703"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat005/ablation_doa_summary.csv",
+    "bytes": 347,
+    "sha256": "8c38b86c7559e5feab3ae31b8afff56a4ac1b4939a1c8aaa8830490a2a9cc862"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat025/ablation_doa_by_file.csv",
+    "bytes": 570,
+    "sha256": "7b77551b06e6120aeabfe2c0b85760b4f85860855bc8437477816f61e9f31163"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat025/ablation_doa_predictions.csv",
+    "bytes": 108982,
+    "sha256": "4b1882337a7687a2221beb3ef88621f9ea8c36563801333b21f9710bc3c0bdb0"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat025/ablation_doa_report.json",
+    "bytes": 5123,
+    "sha256": "3298e17cd930420d04314f4821663363fe3e2ee88bda36eb151e6f21273bebac"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_phat025/ablation_doa_summary.csv",
+    "bytes": 348,
+    "sha256": "2296bba6b1468605a7bce1d230dd681aea3160558271d62873ab7198f1d27853"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_sensitivity_audit.json",
+    "bytes": 2175,
+    "sha256": "031a971428643033de1fd89e614060c3f3808b0f133e47aa73d71f2019831d48"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_sensitivity_comparison.csv",
+    "bytes": 2058,
+    "sha256": "690c95408939e76cf45668631db97b9c6994fc455d5668db5315bb52b14890ab"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_standard/ablation_doa_by_file.csv",
+    "bytes": 1784,
+    "sha256": "6b1c216506106f590a96c5dc049808840e3029c76b531ee28593eeedcdfe50ca"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_standard/ablation_doa_predictions.csv",
+    "bytes": 434844,
+    "sha256": "bc31fe19ff6e6b552cc2b03945d5af102ddf465d8c4b8f60ce4d75e58be870d6"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_standard/ablation_doa_report.json",
+    "bytes": 13558,
+    "sha256": "6afbc245849c0d75d6c9aa95020f603c7e416aa8f4d88bfbc3a490d6f7206b09"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/full32_standard/ablation_doa_summary.csv",
+    "bytes": 929,
+    "sha256": "0d3ac9cbe333a279a2ce8bf30884a114ca7e8c3eb3a62b2f2b83318a3d2fe766"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA01/tdoa_cnn.pt",
+    "bytes": 6839342,
+    "sha256": "c5ed4c7cd332103d84b25ef2b2aff67185fe0267697605b7f0f69b443a186558"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA01/tdoa_cnn_norm.npz",
+    "bytes": 9873,
+    "sha256": "6e06370cbab43c6c6b087664424e9e2b2269369fe035f78dfd86bfb246af3eb6"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA01/tdoa_cnn_report.json",
+    "bytes": 10439,
+    "sha256": "5cc3839f76cf5c5b580e2ff354c5d23d0f76a2ae63a8353573f774dd0a69f8ca"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA10/tdoa_cnn.pt",
+    "bytes": 6839342,
+    "sha256": "b45bf95997b67c66f7c81c5d23d7bd239d6df849eedd3a7e6a72738c0fe91127"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA10/tdoa_cnn_norm.npz",
+    "bytes": 9873,
+    "sha256": "6e06370cbab43c6c6b087664424e9e2b2269369fe035f78dfd86bfb246af3eb6"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_LAMBDA10/tdoa_cnn_report.json",
+    "bytes": 10437,
+    "sha256": "dfaea6496f958ad372855a00a4840f7c94ade127f280883f962393726cd4851f"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT005/tdoa_cnn.pt",
+    "bytes": 6839470,
+    "sha256": "a43aeaa3c93261c5f80e3d644285767c0194870cca59866d959c3d9be3256ce1"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT005/tdoa_cnn_norm.npz",
+    "bytes": 16729,
+    "sha256": "0024b661ba772bcfc234d6ef9451fde9c91c94fb73e33106ffd152566268fd22"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT005/tdoa_cnn_report.json",
+    "bytes": 13403,
+    "sha256": "d8038473f6a9bcc493f8d4785a2787f7d7654acf75230dabc47a67127af54e50"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT025/tdoa_cnn.pt",
+    "bytes": 6839278,
+    "sha256": "b0707e5ee0ebf57d788f2f0baf31bdba6a67c8040c6d0d382a2f233e068de1ab"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT025/tdoa_cnn_norm.npz",
+    "bytes": 5725,
+    "sha256": "a0e69308d83d3fedfd8c3a25e07bdfa62ae7a235b5044db1cc84bcf16a379009"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_PHAT025/tdoa_cnn_report.json",
+    "bytes": 15524,
+    "sha256": "64f50c01c84f7123cd9e55a8236b45c5f981f4520b55338de2cb5f447bd87f4c"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA05/tdoa_cnn.pt",
+    "bytes": 6839342,
+    "sha256": "0e2ebd59beab387f874ef0a200def7dbfce9fab55587c6ad6ca0fce5af72637e"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA05/tdoa_cnn_norm.npz",
+    "bytes": 9873,
+    "sha256": "6e06370cbab43c6c6b087664424e9e2b2269369fe035f78dfd86bfb246af3eb6"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA05/tdoa_cnn_report.json",
+    "bytes": 13063,
+    "sha256": "43b5f02ca3f8099c4427bb08211aeb737c3389ccc3b92e818e88a193c5b03444"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA25/tdoa_cnn.pt",
+    "bytes": 6839342,
+    "sha256": "7faa428be0591c737cce6046dc14093c35b18f565d494172d1dd4868e31516bb"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA25/tdoa_cnn_norm.npz",
+    "bytes": 9873,
+    "sha256": "6e06370cbab43c6c6b087664424e9e2b2269369fe035f78dfd86bfb246af3eb6"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/H_SIGMA25/tdoa_cnn_report.json",
+    "bytes": 13061,
+    "sha256": "987eed113b73c294db2034e5fff22b37924c7768f1f1b5d5ca85b9ce5be4c76b"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/hyperparam_sensitivity_definition.json",
+    "bytes": 777,
+    "sha256": "a931679bf5db4bc146aa963cd4f91e2d2e22a97a24b4de788c199a42da4844e8"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/hyperparam_sensitivity_m6/hyperparam_sensitivity_summary.csv",
+    "bytes": 1292,
+    "sha256": "3b8c276824be984dbf6e31efecd17be9eac49b3229d18e3bed7140493a8f0639"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/plot_rtk_csv_array_axis_match.py",
+    "bytes": 14172,
+    "sha256": "d7cb46a94df3d1f032326d2c0ec101d76093a9ab11ad43427041e3688aceb86c"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/plot_test_srp_vs_cnn_phat.py",
+    "bytes": 6267,
+    "sha256": "51837254fea7fa1b3836ece735b94fea29b2d35a8859489b192dd92030b8afd1"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/prepare_fixed_flight_ablation.py",
+    "bytes": 9619,
+    "sha256": "99910f305d9c65dd4f8feb0692e23ec2c9e7f34e899f1fd061b8c863b4925b59"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_ablation_doa_test_M1_M6_full32/ablation_doa_by_file.csv",
+    "bytes": 2502,
+    "sha256": "1926da8cff3ec3c27b7618e5fb4da707f6128cb36f8365d9060ca451157b0404"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_ablation_doa_test_M1_M6_full32/ablation_doa_predictions.csv",
+    "bytes": 636397,
+    "sha256": "d7225628f292ab0f0cd6efeae0fd9cb8f62f53b311b9f01165878e9b5ef95d99"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_ablation_doa_test_M1_M6_full32/ablation_doa_report.json",
+    "bytes": 14975,
+    "sha256": "b786fe192509d9fcf394bc8582d44ec19d14438a0bc76801d8467560224c9c14"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_ablation_doa_test_M1_M6_full32/ablation_doa_summary.csv",
+    "bytes": 1251,
+    "sha256": "df325d167b8e04a00b3c050ab534e058f116fe152184516d16c659275ed72e9a"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_absolute_dataset_6_8_2/dataset_meta.json",
+    "bytes": 82200,
+    "sha256": "ff5c373463999204ed156e2f868a0211d22af06b6abbe23171e0712a8e6ca33e"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_absolute_dataset_6_8_2/pair_geom.npy",
+    "bytes": 6528,
+    "sha256": "4411f76f32fb897a9b918ff2685cae767a9586faf1b05d1330e1dd4990b905ea"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_absolute_dataset_6_8_2/pairs.npy",
+    "bytes": 2048,
+    "sha256": "a9d192d4881e786705974711cc5533d01804615dbb6a51b6e7c6e7f87b88f817"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_absolute_fixed_split_6_8_2/tdoa_cnn.pt",
+    "bytes": 6839086,
+    "sha256": "6c55b838d6596ae2bbfc1c46fd8a7775942b7b88a21a5dbb901e10ad8f72594f"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_absolute_fixed_split_6_8_2/tdoa_cnn_norm.npz",
+    "bytes": 10021,
+    "sha256": "8501752932955a97856acdb41f8eb8d7964a3277221e9ac8ee355105c98cc5fa"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/real_rtk_absolute_fixed_split_6_8_2/tdoa_cnn_report.json",
+    "bytes": 13166,
+    "sha256": "8e0d2f9ce7ef25b7d8534cf9e52153febf66a6805b3543690de7e4ac4f17ea31"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/record_32ch_with_time_meta.py",
+    "bytes": 31837,
+    "sha256": "69cfa38872ffa0184b10b391416b06ec17673ec4d236e9a118e580c811f1f4f6"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/replot.py",
+    "bytes": 10688,
+    "sha256": "785b94c07434607bac4462c954fc82661960c955b7609f77257faef9de770e36"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/resplit_fixed_point_manifest_6_8_final.py",
+    "bytes": 2411,
+    "sha256": "f622a078fcba639fada5c9a9dff08adfb5498a750dfaabdc4312cf6c3affeeb2"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/summarize_fixed_flight_ablation.py",
+    "bytes": 4130,
+    "sha256": "93bb8208b73f2ed25d49eb540a7ac244f4c13d18286d1270c74014ca7a8cae64"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/summarize_hyperparam_sensitivity.py",
+    "bytes": 6329,
+    "sha256": "61a90a5b5c720a2d4f67bb55e1a497a9f1be3587a0f29c367bb3074d1e6f62f4"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/test_real_rtk_m1_m6.py",
+    "bytes": 49647,
+    "sha256": "1fd88e6f522c2c2e86bb48b0456efda27c7f6ff9fcad5d4643a47402247673bf"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/train_real_rtk_m1_m6.py",
+    "bytes": 58097,
+    "sha256": "cf3c345bfd3c35d0f22238d98c0ab8fc84bed7bf428fe1acb94514c83a1c005a"
+  },
+  {
+    "path": "fpga_acoustic/record_wav/train_real_rtk_tdoa_cnn_final.py",
+    "bytes": 27065,
+    "sha256": "ac1e3a17f5594e982b50446129f0d8dafc879aeee64e9a80bf1167a1a41df70b"
+  },
+  {
+    "path": "fpga_acoustic/rtk/analyze_sync_session_12_2_1.py",
+    "bytes": 20872,
+    "sha256": "77b6f1f9dadbdeacfeaa04ce414062bb6b3357fe9020e8129e95fb0302df8bf8"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/01_rtk_east_north_array_center.pdf",
+    "bytes": 24244,
+    "sha256": "8c3bb5cb98fc6b13b73e5c831acba4b110a53a4a246488ef42a0f5b52f53b0c6"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/01_rtk_east_north_array_center.png",
+    "bytes": 155194,
+    "sha256": "948737133f3f93f73eaf3641f9d3810c0cbdd27c1ab884d02d7380bd65c1ab02"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/02_xy_trajectory_compare_dual_raw.pdf",
+    "bytes": 29173,
+    "sha256": "debffc1694068889f526f617eee98a9656c8ccf2fc5f3e3443cc0a09f0818657"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/02_xy_trajectory_compare_dual_raw.png",
+    "bytes": 266316,
+    "sha256": "d55e216f055edccf02862ca0a60c3e7dac9739e1aa46e1783c29bcca348e3c6b"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/03_3d_trajectory_compare_dual_raw.pdf",
+    "bytes": 29191,
+    "sha256": "4550628bf447312878f77fd2351a31f975a0ac2681a9c6c8750fe19e28e651a7"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/03_3d_trajectory_compare_dual_raw.png",
+    "bytes": 563413,
+    "sha256": "8645884305465058a44712ec0be15e9a4368675ef6787e674aad3c1788df5f02"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/04_az_el_vs_time_dual_raw.pdf",
+    "bytes": 18693,
+    "sha256": "1f020a2f0fa991722904705394a2e8d0fea145a8ec91cdea1ee7423c0c7664c6"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/04_az_el_vs_time_dual_raw.png",
+    "bytes": 401508,
+    "sha256": "2bebcce960fa319653a10b4c485fae205f668c254863e72aa73623b23814267a"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/05_xyz_abs_errors_dual_raw.pdf",
+    "bytes": 16793,
+    "sha256": "8e968e1e46d6a8d729605c24636712d208a4e627bdc1ec370910b02229f70c7a"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/05_xyz_abs_errors_dual_raw.png",
+    "bytes": 449664,
+    "sha256": "d4c2531e9a13f7205a670c64ac0858d83e4aaf00a48face400580e3cef21cc34"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/06_3d_error_vs_time_dual_raw.pdf",
+    "bytes": 14925,
+    "sha256": "29be689037d109b068320179bfade5343f572f9d39b2db63790ef8e83f70d7df"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/06_3d_error_vs_time_dual_raw.png",
+    "bytes": 231385,
+    "sha256": "86f9611221e5d59037a26741d4e71cda20d104893e72a5f29e4e739505ee5c2e"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/center_rtk_clean_used.csv",
+    "bytes": 2880,
+    "sha256": "55ce6441f174e0e2b143e836083e01990edcf1401b4f891079d1726ced86570f"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/trajectory_compare_CNN_SRP_PHAT_raw.csv",
+    "bytes": 25072,
+    "sha256": "a33c7f8162b27edda4fadd14acf5a8500a1ed920aeb07a161ea164cf65636d90"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/trajectory_compare_dual_algorithms_raw.csv",
+    "bytes": 50234,
+    "sha256": "9dd1eab0f8833f2bb4e160f83b92cab17e83ec907769c68e21cf437694b65137"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/trajectory_compare_SRP_PHAT_raw.csv",
+    "bytes": 24808,
+    "sha256": "cf8fb86094b7e546ea22ea1571f1c043d270db02b9f621ef4a766eb935197391"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/trajectory_compare_summary_raw.csv",
+    "bytes": 584,
+    "sha256": "88649acd89a41ed71d95c971e5c3c573a84d160880318c20ed0c1f580bfc8e65"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/uav_rtk_clean_array_frame.csv",
+    "bytes": 57151,
+    "sha256": "5033597d88d6ee98bbefaa17c1a6000b95cfb8335a5ce873c49aed9fc296cd46"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_1/uav_rtk_rejected_points.csv",
+    "bytes": 5,
+    "sha256": "f01a374e9c81e3db89b3a42940c4d6a5447684986a1296e42bf13f196eed6295"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/01_rtk_east_north_array_center.pdf",
+    "bytes": 26839,
+    "sha256": "3b0db47989ad74adfa47c7c8ccad70c33f7bd3687e8e607803a29d63402b92d9"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/01_rtk_east_north_array_center.png",
+    "bytes": 205433,
+    "sha256": "dbe77ed7c0abb3db8ce6179d0cc92df2bcb4b69f18c1b39d3d7e303df8ed7efb"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/02_xy_trajectory_compare_dual_raw.pdf",
+    "bytes": 31585,
+    "sha256": "488030551c865576a35ba777ec41a8c7973993e3e245e8c263454696ef4987d8"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/02_xy_trajectory_compare_dual_raw.png",
+    "bytes": 355441,
+    "sha256": "d3c7a4420eb1435105beb882f9f7e807bd845ef987966df6415266590f9af0c9"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/03_3d_trajectory_compare_dual_raw.pdf",
+    "bytes": 31910,
+    "sha256": "7bcbea71202c3c26780bdafa74a54112126fabfcd36bc7a9c1d4bdadad45e025"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/03_3d_trajectory_compare_dual_raw.png",
+    "bytes": 557288,
+    "sha256": "de1667a5b0d088c6355d396f318dad84aacecfcc1a2ec245cf939c361bc9c75f"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/04_az_el_vs_time_dual_raw.pdf",
+    "bytes": 20467,
+    "sha256": "7defdf7f3d1884d25f893d5511a31688d6a24bc64551164476e852012ae5416f"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/04_az_el_vs_time_dual_raw.png",
+    "bytes": 450423,
+    "sha256": "3d660f882c28a70c43eed21b974fe051f3c2f9c716dc2a89b99b933dda080506"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/05_xyz_abs_errors_dual_raw.pdf",
+    "bytes": 18182,
+    "sha256": "abb33b93c94733386c1bd7a17aee3b6fce55e6ef502875cf7fc8b848f950adaf"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/05_xyz_abs_errors_dual_raw.png",
+    "bytes": 527211,
+    "sha256": "af3f10da99cc7df70e94a3b60588ac0024493cdc4a617c9321f7fa3d7799beb8"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/06_3d_error_vs_time_dual_raw.pdf",
+    "bytes": 15222,
+    "sha256": "6f18fbd9fa106a88677fc9f2af68985c11f75f6c2a1dce38e1c1f4ad5a2e9000"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/06_3d_error_vs_time_dual_raw.png",
+    "bytes": 275770,
+    "sha256": "3bddcfe9e66df6716f221c4d59a7a08114c4bf33c34cd7b6eeab8e3b5fa886ea"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/center_rtk_clean_used.csv",
+    "bytes": 2880,
+    "sha256": "55ce6441f174e0e2b143e836083e01990edcf1401b4f891079d1726ced86570f"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/trajectory_compare_CNN_SRP_PHAT_raw.csv",
+    "bytes": 41975,
+    "sha256": "fbbb5a2b348222ec91902271518762aed9fb84dd493d58c6c1f835d8c7cd0420"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/trajectory_compare_dual_algorithms_raw.csv",
+    "bytes": 84407,
+    "sha256": "85ed82b921c127c39f4f062f8ef087f2ee242a89ae9dbade9db10f4ad1a1487f"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/trajectory_compare_SRP_PHAT_raw.csv",
+    "bytes": 41678,
+    "sha256": "7785d9f14d38911662c9d2a3c5eed816a4a5b9f7c53830a58644cd3a730a06f6"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/trajectory_compare_summary_raw.csv",
+    "bytes": 585,
+    "sha256": "52ce4eb604c136686c8550a7f1a8f77317b7cffd23edf16ef41be072c724485a"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/uav_rtk_clean_array_frame.csv",
+    "bytes": 83030,
+    "sha256": "53f62455440bb06112142eaa8aeb558b8a671f58bee372baf05ffeeed935366e"
+  },
+  {
+    "path": "fpga_acoustic/rtk/compare_dual_srp_cnn_raw_9_3_2/uav_rtk_rejected_points.csv",
+    "bytes": 5,
+    "sha256": "f01a374e9c81e3db89b3a42940c4d6a5447684986a1296e42bf13f196eed6295"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/aligned_frame_absolute_errors.csv",
+    "bytes": 35965,
+    "sha256": "d561404f533674920e1be6cbbe32f50ea8912abe87c73591d53eefff4594a838"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/bootstrap_block_length_sensitivity.csv",
+    "bytes": 4124,
+    "sha256": "462112fb952a89d6adc76373d752d6a5ef1e92142d4d6435b66c385b410daba1"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/paired_mae_reduction_summary.csv",
+    "bytes": 419,
+    "sha256": "c0bfba642fe20c7581fe19690fb117f303db72dd3be768def41bd77e38eb856e"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/real_flight_az_el_mae_block_ci.pdf",
+    "bytes": 20291,
+    "sha256": "97bd6f255c9bba78e4a83c3a1cc1dee653f25d899cabd1597ebccaf08206fcd9"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/real_flight_az_el_mae_block_ci.png",
+    "bytes": 116736,
+    "sha256": "5bec625fe077b22baa2a944d966a0e6cf7f1fb01c72e4b006e93ba162a66c682"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/real_flight_elevation_absolute_error_boxplot.pdf",
+    "bytes": 15722,
+    "sha256": "614bc0876340ea0454cba63b0f4882edbcf103e238571d6bd59a7d1cefd9457e"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/real_flight_elevation_absolute_error_boxplot.png",
+    "bytes": 103853,
+    "sha256": "32b820aa9a72606a648e3856915c367eccb69b8cae62d3a3e12d7f045123e5ff"
+  },
+  {
+    "path": "fpga_acoustic/rtk/fig19/real_flight_error_summary.csv",
+    "bytes": 1488,
+    "sha256": "5ef71fdb6739c5efdc1a3f7a8bf214fc22fc5d1e87618063bb9219494c7a1c94"
+  },
+  {
+    "path": "fpga_acoustic/rtk/network_clock_probe.py",
+    "bytes": 10243,
+    "sha256": "f609ebf93fb94e30d7c0af73980b9d9093ca261f1253ca1a89a42203e1074f47"
+  },
+  {
+    "path": "fpga_acoustic/rtk/plot_compare_3_trajectory_fused.py",
+    "bytes": 53773,
+    "sha256": "dfdfc4ff4c665769b15a94a50f64f4f8b1c012054867f33e177192f3d3b26db6"
+  },
+  {
+    "path": "fpga_acoustic/rtk/plot_compare_rtk_srp_cnn_trajectory.py",
+    "bytes": 7232,
+    "sha256": "6bd5fa48da570e12c2c4b7acbd8e7492e9cd987c5faed834bf297910f90b2eee"
+  },
+  {
+    "path": "fpga_acoustic/rtk/plot_real_flight_error_uncertainty.py",
+    "bytes": 13339,
+    "sha256": "8075c4b6a15667d641a023ddc55c5547e0efc2c4f9c8ee0299e96815ca3d3f33"
+  },
+  {
+    "path": "fpga_acoustic/rtk/rtk_one_click_sync_pi.py",
+    "bytes": 31291,
+    "sha256": "c6aa6205f3284799e43fa754d7527b6c6e3301d08b2e9c5be1f7f60c6c8260da"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/half_hz_withheld_validation.csv",
+    "bytes": 9054,
+    "sha256": "6e58c3d37f76089953dad9367efca0789be3f218dfe0346b9194b2bef2768981"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/rtk_epoch_and_receive_audit.csv",
+    "bytes": 74444,
+    "sha256": "a98ab08223ff14ba00389d9aae8ba9852d87c984180b993653e3cf6d87561ec1"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/sensitivity_and_interpolation.pdf",
+    "bytes": 21312,
+    "sha256": "d5eafa23672a8f7595a2d090b63a22ce6a4f71bbc54d859adcf634b082a3949d"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/sensitivity_and_interpolation.png",
+    "bytes": 141350,
+    "sha256": "0a7244af0aeab1e39111c52bbfe6e99c8acf226d909f7c1416fb2596d25bd40c"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/stationary_position_audit.csv",
+    "bytes": 505,
+    "sha256": "58a74c45563e55083563cbf23fd0e16c3a719884a8bb069be4f7320c7695e9bf"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/statistics.csv",
+    "bytes": 3451,
+    "sha256": "642fe6ff98a6db060aae22df3d8db2ef0a693dc2136aaf3ee507160678cff0ab"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/summary.json",
+    "bytes": 11605,
+    "sha256": "348c094eb267c9692efb561d21a7da56f3e102e8bb574d4bea365c7ef17399f7"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/timing_audit.pdf",
+    "bytes": 75244,
+    "sha256": "290f5c1fd0cf5e70e77d9f93b56057198f14c22a6fa0d87f580728f88f5a450d"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/timing_audit.png",
+    "bytes": 392277,
+    "sha256": "20ec5ecbfbca113c4329e477623cf596fdb7c2d540dd2750f9451af248905e8c"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/timing_label_sensitivity.csv",
+    "bytes": 6116,
+    "sha256": "a5581c61ead851775b787ba76b53fa940f21d7b57ba72a6b0f481e2bb1ef0971"
+  },
+  {
+    "path": "fpga_acoustic/rtk/sync_analysis_12_2_1/timing_label_sensitivity_per_frame.csv",
+    "bytes": 76256,
+    "sha256": "0ac3a71fe7216bc07a3a8a9a0a138e1090b8f8158d62d57d95dc6333f63fee5e"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/6_9_1.csv",
+    "bytes": 15480,
+    "sha256": "c61f2ae04fe896271334512e6be5df455eaf5814a6370d4b5221cbf9f664bea6"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/6_9_2.csv",
+    "bytes": 36250,
+    "sha256": "ab99de51f650cecc6bfce7caf2485bd7498657f03698c716c2d8607f748335a9"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/6_9_4.csv",
+    "bytes": 33423,
+    "sha256": "413b0c961fb6912b3c2f70c2f5984618e6bde742bbdd8f12ab27826139a2e4e9"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/6_9_5.csv",
+    "bytes": 29312,
+    "sha256": "14d003f270993deee4eead818e7b7d20553316bb02bb6c2fe1faeb2a4cf72ef5"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/6_9_6.csv",
+    "bytes": 42603,
+    "sha256": "e1b11fe8b39402d8c58032f3f27d9193ed19abb3ef9d72f18dd5904069389a5f"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/7-30-1.csv",
+    "bytes": 154083,
+    "sha256": "e0c999affcb7dedcf08d15e988ebb12f1fc30302084fe1884b6fdd235c8daa1d"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/acoustic_cnn_srp_phat.csv",
+    "bytes": 49411,
+    "sha256": "9fca35268af7f81b9ef6e314656d0e4da9729a4edafed6e10f943065ac384f1a"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/base_6_1.csv",
+    "bytes": 4269,
+    "sha256": "f92697edbe6434be92657f4042f3dbe139e2db6bbc75b9cb840a943d22fdcd84"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/base_6_1_1.csv",
+    "bytes": 3613,
+    "sha256": "79952105f0e764a312f5c4f517d8aad491aaeefc01601559b05455d9e70b9580"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/base_6_9.csv",
+    "bytes": 2308,
+    "sha256": "416864861e02aee1858de5ab69e075f731f2c04a57382857216c3340acfd1e82"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/base_camera.csv",
+    "bytes": 3384,
+    "sha256": "92aee35ebf181cd8dcaa7a4c2353a66f62993ec20e74d03e68cddc5b29c6f04d"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/base_microphone.csv",
+    "bytes": 4315,
+    "sha256": "df6866e07992eaab2d873c7e79cda2f1c94363b75da337ba2e4285fcb76f9848"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/cnn_srp_realtime_real_rtk_6_1_20260601_150647.csv",
+    "bytes": 37634,
+    "sha256": "cdcb74a6c61e9a85596ccb7e2c31e31713db33a23dc69151fdc03dc90edda0f1"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/cnn_srp_realtime_real_rtk_optimized_6_1_20260601_154939.csv",
+    "bytes": 13170,
+    "sha256": "cc74957279dd45dfa39f3bec01e18a785105d1642cf06a1088258e9d1e91492a"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/cnn_srp_realtime_real_rtk_optimized_6_1_20260601_160044.csv",
+    "bytes": 338,
+    "sha256": "94818f177d6fc9ef84b91c07c235e4c9ed0fc3a87125d3c5c95ff285d60cf2e5"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/cnn_srp_realtime_real_rtk_optimized_6_1_20260601_160147.csv",
+    "bytes": 15483,
+    "sha256": "441bce5c110d63810b9e86ef64ef9b7affe8f361cb593fb1c096c5e9cf0b2d11"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/cnn_srp_realtime_real_rtk_optimized_6_1_20260601_161451.csv",
+    "bytes": 37779,
+    "sha256": "a685be7d824d233169e54956bfa87ad345396e0637ed6f65f202bc1a28bf05e4"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_cnn_srp_raw_6_9_1_20260609_152441.csv",
+    "bytes": 11326,
+    "sha256": "64e7d5210929e169a640947d5e9fb22195cdeb4bf5b7f3874a1d1fdc9b1c1f37"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_cnn_srp_raw_6_9_2_20260609_155630.csv",
+    "bytes": 771,
+    "sha256": "2017f256f94ad040393b833d37d8b4308d0b44a36297bc7ed49dd29dd89ed5cf"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_cnn_srp_raw_6_9_2_20260609_155645.csv",
+    "bytes": 44689,
+    "sha256": "f0a78bce16a816c387c316f27951595d174d63bbca65d355f7374cf8746b1389"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_cnn_srp_raw_6_9_3_20260609_160732.csv",
+    "bytes": 43397,
+    "sha256": "3fe4fd6db6e8238b79cbe38ce3b167aede5fda46868b416cc147b1ef2242b354"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_cnn_srp_raw_6_9_4_20260609_161120.csv",
+    "bytes": 34919,
+    "sha256": "ec352192bc5d63d951c73547b16a9864b332a69d61f55d5f858ef375e3b87ee2"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_cnn_srp_raw_6_9_5_20260609_161737.csv",
+    "bytes": 47082,
+    "sha256": "c6c19e3d75a3f8e98fd9c2de7f395d6ceade64b0df85999076a97a3b4c961135"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_cnn_srp_raw_6_9_6_20260609_162500.csv",
+    "bytes": 77998,
+    "sha256": "1c486b5310e746f1dfa5c33f4e13875894463382340701774b9f06deba0c5df4"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/dual_srp_phat_real_rtk_cnn_6_9_1_adaptive_20260609_145407.csv",
+    "bytes": 15734,
+    "sha256": "b1287f3ac19daf17465c4288b6991e4cfd80b33625fce04880e24ebc3f74ecef"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/rtk_fixed_20260609_152616.csv",
+    "bytes": 7952,
+    "sha256": "36f90dec779faebe19f081121604e7e2cd7993e973b270b42e80eca4ced31b1d"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/rtk_fixed_robust_20260609_154430.csv",
+    "bytes": 6384,
+    "sha256": "f75046c5e605438ca1989b02d485381ca18f9896447dab404911f45c49fe2810"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/rtk_raw_all_20260609_152616.csv",
+    "bytes": 262126,
+    "sha256": "723bec52961d45ed211b8d1b533d0cdc48cdfb8583779727fd343fffc9870d41"
+  },
+  {
+    "path": "fpga_acoustic/save_traj_results/rtk_raw_all_robust_20260609_154430.csv",
+    "bytes": 137530,
+    "sha256": "c458d6fffcb8848d4234619b6423f255f9ad9487212076a3f4947b8ef84f3ab2"
+  },
+  {
+    "path": "fpga_acoustic/simulation/acousticTrackingModels.py",
+    "bytes": 13456,
+    "sha256": "540cfb39c824748908201a3878c6ff8021643429c5d91a1fcfa8a96128083f0f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/acousticTrackingModules.py",
+    "bytes": 10295,
+    "sha256": "e2ece8fc5ef8331a961cf08da3d15596e3314d8d3092af3a252bdf5366b272c7"
+  },
+  {
+    "path": "fpga_acoustic/simulation/analyze_hhxx_band_energy_snr.py",
+    "bytes": 9049,
+    "sha256": "6d66d95e3fc974daa1c04d86231ff8e8ea8a15e0797e9dc60f243d295e75f587"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_comparison/band_mae_both_noise_scenarios.pdf",
+    "bytes": 23001,
+    "sha256": "7b0a2368e014f3cfbe46b85db3d4040ba9d8eb886255308af9c80f7ad8439eb5"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_comparison/band_mae_both_noise_scenarios.png",
+    "bytes": 207616,
+    "sha256": "4a2a9e40c88a6d01dcd4c6ca15e4edc2b899e8b06ef6a3652680135fdf281919"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_comparison/combined_summary.csv",
+    "bytes": 7631,
+    "sha256": "4aad61f87f9df5e3088b21ecabc81b6a909c83a5af16ed33cdf1134d0ab62e7e"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_comparison/paired_differences_vs_500_1950.csv",
+    "bytes": 4136,
+    "sha256": "feaad87da9fc8914528b8a731b0ff533be9947c4de5cd916e420b1ee59e076b9"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results/band_accuracy_vs_snr.png",
+    "bytes": 89345,
+    "sha256": "f4cd1e845c644ee19b62e2d85009a5156b5d337018c78e60445e32668c4712d9"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results/metadata.json",
+    "bytes": 1404,
+    "sha256": "4c4cc78dc7dd4b7d81faa2a5dd9ef37b25636cde900cf598eb52ad0514cdfc5a"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results/summary_by_snr.csv",
+    "bytes": 856,
+    "sha256": "6e2225779e1bcebf00f51a119885e7ad39495dc0528a9829ea5408529da8192e"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results/trial_results.csv",
+    "bytes": 48236,
+    "sha256": "ed05fc4246b5770ee1a0648e4128250c9e0b275708a59f9d36811d3fb7f014a9"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_measured/band_accuracy_vs_snr.png",
+    "bytes": 184924,
+    "sha256": "8a5b801e7df5347c01c2e75993a6dd1a44b597f3d952082634e88fc85e2f06e9"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_measured/metadata.json",
+    "bytes": 1560,
+    "sha256": "e5d100f711ff30d957a34824ecf14373a72cc8b1010b4a1ad6b7c1b04bf3cd3e"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_measured/summary_by_snr.csv",
+    "bytes": 3733,
+    "sha256": "c2e7dee5ed7b0204cd39368fc9728d745f33f7c3a90afb6e77669e2bf8183cc5"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_measured/trial_results.csv",
+    "bytes": 237016,
+    "sha256": "624329acf8beebe7f58a55cc39343d84c8f0e6de3b536c9b9faac16e9b797216"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_white/band_accuracy_vs_snr.png",
+    "bytes": 184904,
+    "sha256": "01cc54e26e31ae72cc5c5c9704290dd47e2b22d2a674678171523a31b706f5c0"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_white/metadata.json",
+    "bytes": 1429,
+    "sha256": "dd8d23a76fb908d4430b948ae449281282976d98cdc87f511a4d0a040dea4a14"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_white/summary_by_snr.csv",
+    "bytes": 3661,
+    "sha256": "3bf868874f9a8863c2009e2f8e1dcde50ca916a3e61e639e0fc326809bc6511b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/band_srp_phat_results_white/trial_results.csv",
+    "bytes": 218535,
+    "sha256": "dee7d5cdac928ac26f286077e31dc509440f0a62fe040008939a99193e06ee3d"
+  },
+  {
+    "path": "fpga_acoustic/simulation/baseline/azimuth/doa_sim_all_results.csv",
+    "bytes": 9034544,
+    "sha256": "129faac6adf9372f586212e583daf339f2fc23f6fe36e81e7454fa6c6bcdd23d"
+  },
+  {
+    "path": "fpga_acoustic/simulation/baseline/complex/trial_results.csv",
+    "bytes": 815923,
+    "sha256": "226a45e8b71844440cd90095207cb66eeac95fab9b1f6e9d458af2ffe8cd4237"
+  },
+  {
+    "path": "fpga_acoustic/simulation/baseline/snr/doa_sim_all_results.csv",
+    "bytes": 1479310,
+    "sha256": "30ba1d37999ed79b752cb49642b4eeaa75c4bf383d9d16ba3ca340c2faf335ad"
+  },
+  {
+    "path": "fpga_acoustic/simulation/calculate_three_method_overall_metrics.py",
+    "bytes": 8566,
+    "sha256": "da7a391d0d8d16aa54ed0b49d010725cab5dff9f3c7381ae2e24e488d39cdfba"
+  },
+  {
+    "path": "fpga_acoustic/simulation/compare_srp_phat_bands.py",
+    "bytes": 17817,
+    "sha256": "a6ef8b627fc57c0b70c8e8c5e40b7c82d46146fadcf7b696c7db6c098c5e05c4"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complete_ico_paired_error_changes.py",
+    "bytes": 5350,
+    "sha256": "3ea366687f36d0c228661e6f3d27f7a29c2676f84b547efd331250829a0c4e71"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/doppler_doa_mae.pdf",
+    "bytes": 18116,
+    "sha256": "671915c6d342d227864d37529473ce813e677d48c896e0e3e85479609d6756dd"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/doppler_doa_mae.png",
+    "bytes": 161559,
+    "sha256": "75adbedf4c0492cb1e81dd2417b7ac86013b998e0059c0950cf411f12f7d9e85"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/metadata.json",
+    "bytes": 1158,
+    "sha256": "382a2aa8efc9f79266bdb7ed7d0c6577c7eb945551d57b3133fc52c4056d0d26"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/multipath_doa_mae.pdf",
+    "bytes": 20677,
+    "sha256": "67be66bebfcae581330a944df09a6223933832c31ee748a94513a2abee712343"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/multipath_doa_mae.png",
+    "bytes": 212145,
+    "sha256": "8f3343ee4bf0119e66039fc533dc08e664a869cf0b6c29ab9add866354345f81"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/paired_error_changes.csv",
+    "bytes": 2584,
+    "sha256": "0d454bd10768751c0515f7088b8fe02ae3ba0ca7256b455008efafd21446afdf"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/paired_error_changes_before_ico.csv",
+    "bytes": 2740,
+    "sha256": "ec8c7ed6a25e1713da693d6258b3def0ef6e571b2c534d6e4c97da5273c6eaef"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/summary.csv",
+    "bytes": 3227,
+    "sha256": "dc7dc12bd8b3b3d91a46a121ccefb4c83e45f18e6319d020051252653f7559fb"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_results/trial_results.csv",
+    "bytes": 815923,
+    "sha256": "226a45e8b71844440cd90095207cb66eeac95fab9b1f6e9d458af2ffe8cd4237"
+  },
+  {
+    "path": "fpga_acoustic/simulation/complex_environment_robustness.py",
+    "bytes": 18811,
+    "sha256": "a8ab3031e88ec19c74466988c32a9d0da1468e4a02c48a5f13fe8e5346f2d52b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/datasets_hhxx/extract_3/strong_5_hhxx_5_ch15.wav",
+    "bytes": 11520044,
+    "sha256": "0dbf7c0cf9966a7bce31566834e6c7ffa12c2097b019e29fce5c31c84d3950c1"
+  },
+  {
+    "path": "fpga_acoustic/simulation/datasets_hhxx/extract_wav/strong_1_hhxx_1_ch15.wav",
+    "bytes": 5760044,
+    "sha256": "df913f63d4e8b0fec6a7e8b25d46ae4ccedb92e5ac2953f46c571a010d3e0884"
+  },
+  {
+    "path": "fpga_acoustic/simulation/datasets_hhxx/extract_wav/strong_2_hhxx_2_ch15.wav",
+    "bytes": 5760044,
+    "sha256": "dbdf398b07f06131597748de554422153d73730cfc30a3b0c0fb7df9f99bba8b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/datasets_hhxx/extract_wav/strong_3_hhxx_3_ch15.wav",
+    "bytes": 5760044,
+    "sha256": "de4834ed6bc09eb4c437d13dbe0c410e5ca2f0ffa02658bd70e58424a8c88f4e"
+  },
+  {
+    "path": "fpga_acoustic/simulation/datasets_hhxx/extract_wav/strong_4_hhxx_4_ch15.wav",
+    "bytes": 5760044,
+    "sha256": "03ec8436d8650243db34ac4c3a625880ee33c62541c43b9cc4f34a984c573dc8"
+  },
+  {
+    "path": "fpga_acoustic/simulation/diagnose_fixed_angles.py",
+    "bytes": 8598,
+    "sha256": "cb6a668e412decd54602bfa0d15f156e5466f898e77ab85986d5f54381dfc0c6"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_azimuth_hybrid_gpu0/doa_sim_all_results.csv",
+    "bytes": 9034544,
+    "sha256": "129faac6adf9372f586212e583daf339f2fc23f6fe36e81e7454fa6c6bcdd23d"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_azimuth_hybrid_gpu0/doa_sim_summary.csv",
+    "bytes": 25113,
+    "sha256": "cea4699b9ad6493d76003f423e553f0bbba492901035a7d4e6faf77684fb4c3a"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_azimuth_hybrid_gpu0/figures_paired_azimuth/p95_vs_az_snr_10_el_30.png",
+    "bytes": 293417,
+    "sha256": "67499555ab7e456197b67fa113fa1ca380f7163ab1b1f8948eb78f8317ae38ac"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_azimuth_hybrid_gpu0/figures_paired_azimuth/rmse_vs_az_full_and_zoom_snr_10_el_30.png",
+    "bytes": 371681,
+    "sha256": "f1dbd54ee75497645c25705d6813d26a4b2ae3a0a80f779134d0632004fc4a45"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_azimuth_hybrid_gpu0/figures_paired_azimuth/rmse_vs_az_full_snr_10_el_30.png",
+    "bytes": 228699,
+    "sha256": "b0406b0ea0959092e5235341e001ab8599e72fb0e144ca90658f9517d2027ec0"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_azimuth_hybrid_gpu0/overall_localization_performance.csv",
+    "bytes": 183,
+    "sha256": "ea618e74628e7649ff2d8f899016a2530a76a98a659a03bec361b105fc23de89"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/doa_sim_all_results.csv",
+    "bytes": 1479310,
+    "sha256": "30ba1d37999ed79b752cb49642b4eeaa75c4bf383d9d16ba3ca340c2faf335ad"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/doa_sim_summary.csv",
+    "bytes": 4129,
+    "sha256": "6ea3ed8b87c3f7183ed93468f0c80b8f6add9b6f919fe982311cd11c8033720b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/doa_sim_summary_by_snr.csv",
+    "bytes": 3812,
+    "sha256": "2c3c7b478d2c8f6d00a3948c022c164c0e2faa2583ad52be58b5ce3c2784ef02"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/figures_paired_snr/mae_vs_snr.png",
+    "bytes": 174334,
+    "sha256": "9a214b9fdc52f10337c892b0505cfec87bb0a04d463a35cde91541f86edca955"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/figures_paired_snr/p95_vs_snr.png",
+    "bytes": 169264,
+    "sha256": "7eecfc6c25305942098da606ad24d5137b7898ddcd44dd8e6e3684e3266f3db2"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/figures_paired_snr/rmse_vs_snr.png",
+    "bytes": 180053,
+    "sha256": "3eef336978eb195e4298d381b5a47d75aa37e0ac029eb72d429c91b7686b70f3"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/figures_paired_snr/rmse_vs_snr_full_zoom.pdf",
+    "bytes": 37938,
+    "sha256": "5d12bb09cdfa2264ff8a0ac283ce798816f2d1801c59fa109fecc5f3dfc8348b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/figures_paired_snr/rmse_vs_snr_full_zoom.png",
+    "bytes": 609620,
+    "sha256": "9cb0ea84eb4f59e71bf0d09417204cbda58eb0d51b38a17afe88128bd4e98a8f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/doa_sim_results_paired_snr_hybrid_gpu1/figures_paired_snr/valid_rate_vs_snr.png",
+    "bytes": 93470,
+    "sha256": "2f2bf46af8ba71fdda3ecd6d63a9ea5e2f7479d5b6c13c47f4eefa4c8e279e20"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/__init__.py",
+    "bytes": 422,
+    "sha256": "acacaf13ae1b60c38c5c01b811f30c4951b1805674c79d5db7cda946cc389471"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/_backends.py",
+    "bytes": 21281,
+    "sha256": "ec10222967412cbbc08abc9f8700dbc318251835bd0e1e4534c4f51114aecf19"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/_torch_specific.py",
+    "bytes": 4138,
+    "sha256": "c8c6907aa0198412d647543e26feae4483497f344e84b6feaf328a7afa5e7d45"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/array_api.py",
+    "bytes": 5247,
+    "sha256": "8ce6fc461c0b4bdc286ff63f7bf2ab9c147a8a140fa01d8bcb4b5fac7afefd99"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/einops.py",
+    "bytes": 37569,
+    "sha256": "b17bc3f12585aae7f38b24092913e67c018754dd5c303bd838f36e67c2f55d05"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/experimental/__init__.py",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/experimental/indexing.py",
+    "bytes": 121,
+    "sha256": "c8515f956dfe915ebfe4f3c953bfe3389b090425825a513874696ef60c123d7a"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/__init__.py",
+    "bytes": 3747,
+    "sha256": "bc1b6702dd9a7ece1096aa5e154e1d95937106e0bd2179777e68a593ed8ecc73"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/_einmix.py",
+    "bytes": 11125,
+    "sha256": "90dc96d390441be9a2329bb5bc642a297afc38931efb1c1e4bf68c520b9eaea3"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/flax.py",
+    "bytes": 2536,
+    "sha256": "cc5cbcde048b466df570bb8a151bd9f36fc7b1e7e75cf6d1be42998752a40b52"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/keras.py",
+    "bytes": 212,
+    "sha256": "fbb4a8d30f78a61bdff47756d318b6992781834daa54fbc0c9fa7fd57474d8d3"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/oneflow.py",
+    "bytes": 1864,
+    "sha256": "6043f3cf8c5cec10d141f6fcba50f7b5ea9025d6ceeaa420ed9e0a20f5532f3f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/paddle.py",
+    "bytes": 1907,
+    "sha256": "f1c45943c053f6f60473387ba4d3eba2e4ccff75e32edcb686ddac76f5cd1622"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/tensorflow.py",
+    "bytes": 3324,
+    "sha256": "4fdba1495c1b5d111a85cdf5011007a0de4afbbcecb92f0d44d3dd63a664d417"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/layers/torch.py",
+    "bytes": 2399,
+    "sha256": "e74e06f7d904832edd93550f05b8fd873266664007c1584c0c537ff09fa9dc2f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/packing.py",
+    "bytes": 7650,
+    "sha256": "d7037dbcc6be728ab5462391fcdbb6697aa0224ac37f78fe37543e60dd3ec56a"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/parsing.py",
+    "bytes": 6746,
+    "sha256": "c5ba9cbf045e2e244e12e7287a0676d1642210794b834bb1a3fbd8a1ecca07fe"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops/py.typed",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "fpga_acoustic/simulation/einops_LICENSE",
+    "bytes": 1073,
+    "sha256": "30d984364296f51ffaecad4b01ee127e95250c5068918d4b66fc96206723e434"
+  },
+  {
+    "path": "fpga_acoustic/simulation/ico_doa_baseline.py",
+    "bytes": 6759,
+    "sha256": "204132b608d33f74f7a6f4e8f46f82bc6644649ff8444073e7ba18a65c28ca02"
+  },
+  {
+    "path": "fpga_acoustic/simulation/ico_doa_synthetic_5_11.py",
+    "bytes": 6334,
+    "sha256": "3b3a60733939252a9fc72c99e96f6fa2277d2c8526e83b2b798ed992c57cdfc9"
+  },
+  {
+    "path": "fpga_acoustic/simulation/ico_doa_synthetic_5_11_manifest.json",
+    "bytes": 2152,
+    "sha256": "53115dd20f135be5b490f65f9d70c79ac5a8c133061d68f8f37d272c5263ef6d"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoCNN/__init__.py",
+    "bytes": 311,
+    "sha256": "4e6a02065e3c23e63276e365dc5fc1a74d76cbc38847214918c19ec14779e233"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoCNN/icoCNN.py",
+    "bytes": 12082,
+    "sha256": "8e6a18a95db13ee67f2472cd2b3d84bc612c06041625ed354087e1dde2e5230f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoCNN/icoGrid.py",
+    "bytes": 2507,
+    "sha256": "19d0e11a690a2a145cbf7dbb087eaef49d17520514e11ad5b49f9c16edd4856f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoCNN/plots.py",
+    "bytes": 11828,
+    "sha256": "4d65f202e668f714718fb0e892f75bfbac9aa45664131a94a74f9060ee1fcec1"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoCNN/rotation_matrices.npy",
+    "bytes": 4448,
+    "sha256": "b4619102e71c315fb0ebfcd21f54a219aa761dec8dff3cd31fc83aff5cbef9be"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoCNN/tools.py",
+    "bytes": 4266,
+    "sha256": "22e695710b79470b98b57766d5f1b036eabefa6dd56496ae991a306a5ca7fc5b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoCNN_LICENSE",
+    "bytes": 34524,
+    "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+  },
+  {
+    "path": "fpga_acoustic/simulation/icoDOA_LICENSE",
+    "bytes": 34524,
+    "sha256": "8d56b405468aad11f87ab5763f901e276e08d9646ff5c8481b1762b6b789e9ed"
+  },
+  {
+    "path": "fpga_acoustic/simulation/offline_doa_sim_compare_azimuth.py",
+    "bytes": 84847,
+    "sha256": "81af255c33e84091617011a39616e0d56c95dfb1c67d1476f16eb9734bbc6a7b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/offline_doa_sim_compare_snr.py",
+    "bytes": 84091,
+    "sha256": "93437ce24d1300e1c963bf49a7f04081f35de3e5dfd85a3706b1a7ef0729e8b5"
+  },
+  {
+    "path": "fpga_acoustic/simulation/plot_complex_environment_results.py",
+    "bytes": 4793,
+    "sha256": "1e1d1b016aac244a11ad91cf32300ad621085e30732f091d6a92df8a8fa9ba42"
+  },
+  {
+    "path": "fpga_acoustic/simulation/requirements.txt",
+    "bytes": 46,
+    "sha256": "d871c7da7d782f0870552b6814a0c26e8d67d63d02051cfc254f863db1156b86"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results/best.pt",
+    "bytes": 1182480,
+    "sha256": "82e904bfd3832a1feb5190259ef72223f2ae50eb174d3a53d8cb3bae9e12d872"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/azimuth/doa_sim_all_results.csv",
+    "bytes": 11967364,
+    "sha256": "97db0c42cd3e7374238d2f0fd2e0090d317dc64e15f17e60dcd1254fa3a84c32"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/azimuth/doa_sim_summary.csv",
+    "bytes": 33212,
+    "sha256": "271b63bd7c9b816e29761bcd86b4e8a0e8f2113de82b376e92640f0ed839f74b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/azimuth/figures_paired_azimuth/p95_vs_az_snr_10_el_30.png",
+    "bytes": 352457,
+    "sha256": "b5eda04b152738f8f5ec1a37c631302009f1bcfd7ddc7a369f634c8e56747c20"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/azimuth/figures_paired_azimuth/rmse_vs_az_full_and_zoom_snr_10_el_30.png",
+    "bytes": 517383,
+    "sha256": "bb1c9e142bd3cf6cf04260500559b8f45ac2b5bacb9eb038bc73a70c6f9a4ba0"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/azimuth/figures_paired_azimuth/rmse_vs_az_full_snr_10_el_30.png",
+    "bytes": 306218,
+    "sha256": "01a20fd84d91aa539c44c22457b44c2cf132e55560e6e02eb3b230283e256cc8"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/best.pt",
+    "bytes": 1182480,
+    "sha256": "82e904bfd3832a1feb5190259ef72223f2ae50eb174d3a53d8cb3bae9e12d872"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/complex/metadata.json",
+    "bytes": 1363,
+    "sha256": "65f04f7534fc1267c9c9af32e216a6abd45911a18439ca30a00ef55b6fbcb2c8"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/complex/summary.csv",
+    "bytes": 4468,
+    "sha256": "156db7e47af04439fb019bc40b67d2a78f399232eb2cb2cf57e99203135620f1"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/complex/trial_results.csv",
+    "bytes": 1040263,
+    "sha256": "085d40e0f04b62cef9042a01ee7a8c813c0cfce2a95739ef3e450016dd3b75ab"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/fixed_val_diagnostics.csv",
+    "bytes": 8066,
+    "sha256": "c7646b4ff8194a470965a16ff1a2c56e35d1092178c2f0baed9b1b680a8c42ad"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/history.json",
+    "bytes": 12333,
+    "sha256": "2313d1214f86c3ed33e70090a7455e8f23b4801625c31069c6ff4142e341b994"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/paper_4_5_assets/azimuth_doa_rmse_four_methods.pdf",
+    "bytes": 16316,
+    "sha256": "dfe437959e09d8ed896b8aa8729a5fbeb405a18b0c1c69d7023774195dec15d1"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/paper_4_5_assets/azimuth_doa_rmse_four_methods.png",
+    "bytes": 342892,
+    "sha256": "b79f01de01f6d9e57acb662eaadaba8cc64071f1e38ce6c7bee86acae61a9096"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/paper_4_5_assets/azimuth_doa_rmse_four_methods.svg",
+    "bytes": 41241,
+    "sha256": "5b871185178127c90ff8912513963ed32b82659387cd2bcfba3156919d25f14d"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/paper_4_5_assets/make_paper_figures_and_table.py",
+    "bytes": 12043,
+    "sha256": "283db1a29b60b1d5e424e2e63256f81a7d83bebdcedf821d007679c4df6996cd"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/paper_4_5_assets/snr_doa_rmse_full_and_detail_four_methods.pdf",
+    "bytes": 16433,
+    "sha256": "227fe742b0fbbf890f534ad9e3f9e84428b6a5a91831bfb17aaf707e536ebeec"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/paper_4_5_assets/snr_doa_rmse_full_and_detail_four_methods.png",
+    "bytes": 356168,
+    "sha256": "8f9a11bbbc199d79290acbecce94509050633312737cf84acf2b8b9ab62fbed5"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/paper_4_5_assets/snr_doa_rmse_full_and_detail_four_methods.svg",
+    "bytes": 35242,
+    "sha256": "b905483195ed55dd8b8aa93e73ae67fd5e2d1f7c34f4e191173cb7c21fb827f6"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/snr/doa_sim_all_results.csv",
+    "bytes": 1967660,
+    "sha256": "b48bcdc9876882715058c59beb28d1bf6c39c9d3053c9cdd3e405cd2789c5d20"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/snr/doa_sim_summary.csv",
+    "bytes": 5451,
+    "sha256": "e39fa755ba1bb40220b03ee80fc9136496c94da11fb341731a7573c6b118d4c7"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/snr/doa_sim_summary_by_snr.csv",
+    "bytes": 3399,
+    "sha256": "4ae53e71c1e2fb715de15c9589a48337fa91577d3f257262a82feb824c2c49b8"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/snr/figures_paired_snr/mae_vs_snr.png",
+    "bytes": 196927,
+    "sha256": "e4795d4548f946520a18a6dde6558c2ab44640902411dbb31207532be0649ff6"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/snr/figures_paired_snr/p95_vs_snr.png",
+    "bytes": 196088,
+    "sha256": "5926861e310c98c3a262103587620f8f081015f0818b5075f664b99e318d25f3"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/snr/figures_paired_snr/rmse_vs_snr.png",
+    "bytes": 202432,
+    "sha256": "b9e48114cc77aad87bf4a2a161c49a57532e15c0d34c6467ac4f5464966720e0"
+  },
+  {
+    "path": "fpga_acoustic/simulation/results_12_2/snr/figures_paired_snr/valid_rate_vs_snr.png",
+    "bytes": 98735,
+    "sha256": "d13cdf0be654e59fb8c5550fbbb6cbf5e5f0c419ff064f546af73ff1add22355"
+  },
+  {
+    "path": "fpga_acoustic/simulation/summarize_srp_phat_bands.py",
+    "bytes": 4280,
+    "sha256": "8684a8b3e5b04a6c150f93c964cc4de0dc9a5142b7810bf2371a96d5021d0e1c"
+  },
+  {
+    "path": "fpga_acoustic/simulation/TDOA_Models_5_11_hhxx/tdoa_cnn.pt",
+    "bytes": 6837742,
+    "sha256": "a1deea4b3a4414bf4e873363aff7d39cfa0da29898a9dd24c417c3d072d8ee08"
+  },
+  {
+    "path": "fpga_acoustic/simulation/TDOA_Models_5_11_hhxx/tdoa_cnn_norm.npz",
+    "bytes": 8560,
+    "sha256": "f75f97f9b89f771ff75320168a29fb7858f8fc6f929bf914fcfa2f02df78b96d"
+  },
+  {
+    "path": "fpga_acoustic/simulation/train_ico_doa_baseline.py",
+    "bytes": 11736,
+    "sha256": "4198d480378c3c6cb8b2dda0df55563c2d94ba09fe19db83634197c0e66533ad"
+  },
+  {
+    "path": "fpga_acoustic/simulation/validate_ico_doa_checkpoint.py",
+    "bytes": 3217,
+    "sha256": "8bd0635424e77bc1e6a3fc665e4bc52a912e9131e9de243e32fb409bacbb0040"
+  },
+  {
+    "path": "fpga_acoustic/simulation/validate_ico_doa_pipeline.py",
+    "bytes": 2964,
+    "sha256": "c61645f9466aa14e42661207c0b542fefac9245beec6fa7bf4f82b3833895b5f"
+  },
+  {
+    "path": "fpga_acoustic/simulation/weight_sensitivity/frequency_weight_matched_aperture_contrasts.csv",
+    "bytes": 196,
+    "sha256": "f17c98609fedbd86cfbc0e02b0122326b364e9d96e1ee57b19c2bf7b68797143"
+  },
+  {
+    "path": "fpga_acoustic/simulation/weight_sensitivity/frequency_weight_sensitivity.csv",
+    "bytes": 729,
+    "sha256": "3dffc3173fe395188a6359adb3b09b62685c10dc8983f3fc55afffc847ae135b"
+  },
+  {
+    "path": "fpga_acoustic/simulation/weight_sensitivity/frequency_weight_sensitivity.pdf",
+    "bytes": 37166,
+    "sha256": "8194f09e1b1cf15ced85a185240d26a686a56622f5ce0da2494361b473a439e1"
+  },
+  {
+    "path": "fpga_acoustic/simulation/weight_sensitivity/frequency_weight_sensitivity.png",
+    "bytes": 63724,
+    "sha256": "a3a96a0a62068fc5304ea0925efd7d2fab1b3d169e86efd77700655fadbde367"
+  },
+  {
+    "path": "fpga_acoustic/simulation/weight_sensitivity/frequency_weights.csv",
+    "bytes": 6981,
+    "sha256": "9319ac34c1b7cf852a5738645f8575d718525020fe4ce3cf0579a03dca07aa41"
+  },
+  {
+    "path": "fpga_acoustic/two_srp_phat_real_rtk_6_9_raw_final.py",
+    "bytes": 10353,
+    "sha256": "65a2e23f26fa74963ee67978f2080a2dc5d0535feb2d223c9ccdcee0162596c3"
+  },
+  {
+    "path": "LSTM_Models_5_11_hhxx/mfcc.json",
+    "bytes": 18480,
+    "sha256": "e44871c2be250f3a8fabd610ecf1c9b942264d32dd9596accccdd3b1092b7e4f"
+  },
+  {
+    "path": "LSTM_Models_5_11_hhxx/mfcc.pt",
+    "bytes": 5325494,
+    "sha256": "07855f18ff7360a04ac4636b3b81329e8ebdfab960a6f1a3ae397e6f684cbb14"
+  },
+  {
+    "path": "matlab/array_objectives_d1234.m",
+    "bytes": 613,
+    "sha256": "dd5a3b815796f3887a0f0a208cb447332ccc707f9a6f6b4068286879bc24372d"
+  },
+  {
+    "path": "matlab/evaluate_array_metrics_d1234.m",
+    "bytes": 2231,
+    "sha256": "9a61082e7b666e359614150f36c1d43afbc3d13bbbeda8b7bb509fc42e60318f"
+  },
+  {
+    "path": "matlab/evaluate_pattern_metrics.m",
+    "bytes": 1968,
+    "sha256": "24915b03afe62662ed7fe2b971297a1119c03240d252deaee9c181dbfb72ecab"
+  },
+  {
+    "path": "matlab/nsga2_optimize_spoke_array_d.m",
+    "bytes": 11154,
+    "sha256": "c276d4f419f53bf13b9c1cf20cfd688528d160980c8333c685f1c24a6ace12af"
+  },
+  {
+    "path": "matlab/plot_9_1.m",
+    "bytes": 49127,
+    "sha256": "131c7628c52e81faf793609be470216fd5e26bb59dda18555fc11a4f3a1d3bc6"
+  },
+  {
+    "path": "matlab/radius_constraint_d1234.m",
+    "bytes": 139,
+    "sha256": "f7e71e309acb607235ec93588b4c4b3e9eefc29ed82793d5c4b27805554fbcbc"
+  },
+  {
+    "path": "matlab/reference_results/array_comparison_baseline_nsga_mopso.csv",
+    "bytes": 6121,
+    "sha256": "8bfb2bfb6f8e60873485356f6d78b83ef1ca470f1b26af04182b11f121c50b6d"
+  },
+  {
+    "path": "matlab/reference_results/array_comparison_baseline_uniformmatched_nsga.csv",
+    "bytes": 6135,
+    "sha256": "dd10c8eb66bef4c3c28a94096578f0040bbba76e921e03df04fc16f85b4c5d40"
+  },
+  {
+    "path": "matlab/reference_results/NSGAII_Final_Pareto_Solutions.csv",
+    "bytes": 19562,
+    "sha256": "99959bcfba381446552fa21e2cc828359a3b2f0bd322e389ae275043d8373510"
+  },
+  {
+    "path": "matlab/reference_results/NSGAII_Selected_Compromise_Solution.csv",
+    "bytes": 405,
+    "sha256": "11bd83be599bf5f7949b7fca8647e894472212fb90bfee480fb0cc9809e81f42"
+  },
+  {
+    "path": "matlab/reference_results/wideband_performance_vs_elevation.csv",
+    "bytes": 1091,
+    "sha256": "26c76ae534803f5ed5df1d72ac1879c08a1b50f35ddae1b6e57cbbb70a3c472b"
+  },
+  {
+    "path": "matlab/reference_results/wideband_summary_baseline_uniformmatched_nsga.csv",
+    "bytes": 268,
+    "sha256": "fb0c1ff5e48369a39aafc11747abad21b579134754c1c8ef7ab54dceea21ee1e"
+  },
+  {
+    "path": "models/detector/cnn_mfcc.pt",
+    "bytes": 1033390,
+    "sha256": "955b327480ef7f29a212eeede62d3f92ba28057631602490d2d308765b21d16c"
+  },
+  {
+    "path": "models/detector/mfcc_inference_norm.npz",
+    "bytes": 1844,
+    "sha256": "64f87e0785963691e0d0feb1977125a460f0e1264de4bdd58f4e9c26ae2a85bc"
+  },
+  {
+    "path": "models/detector/normalization_provenance.json",
+    "bytes": 212,
+    "sha256": "5b06751855f3b135e39377784964079ad04416781e71e81974a212310ac79caa"
+  },
+  {
+    "path": "README.md",
+    "bytes": 5617,
+    "sha256": "59180ea378a404569fd6d1e7b656c231783c74c52d1f2a5c1a49545ba5c07764"
+  },
+  {
+    "path": "README_zh.md",
+    "bytes": 4376,
+    "sha256": "4fcbffddeb00b3e82d2884a3a23d2032f2a52b5888162ffc89de3c7c1ea0448b"
+  },
+  {
+    "path": "requirements-hardware.txt",
+    "bytes": 65,
+    "sha256": "cc13d5db0fb424b23868fad29780da5bb1759c9941b22157402f40a26b120304"
+  },
+  {
+    "path": "requirements.txt",
+    "bytes": 96,
+    "sha256": "2f2ecbdcb42904c9edf5c0785619462d725e3448e3e56285fe85d7174542c164"
+  },
+  {
+    "path": "TDOA_Models_5_11_hhxx/tdoa_cnn.pt",
+    "bytes": 6837742,
+    "sha256": "a1deea4b3a4414bf4e873363aff7d39cfa0da29898a9dd24c417c3d072d8ee08"
+  },
+  {
+    "path": "TDOA_Models_5_11_hhxx/tdoa_cnn_norm.npz",
+    "bytes": 8560,
+    "sha256": "f75f97f9b89f771ff75320168a29fb7858f8fc6f929bf914fcfa2f02df78b96d"
+  },
+  {
+    "path": "TDOA_Models_5_11_hhxx/tdoa_cnn_report.json",
+    "bytes": 6190,
+    "sha256": "b2656837c8d06fe08c0e2bf49e381f0f60b96c7e3fe6410d57b2fbccb678ea9e"
+  },
+  {
+    "path": "THIRD_PARTY_NOTICES.md",
+    "bytes": 877,
+    "sha256": "de079ff87170a73cbcf0f7c73f47963a0461ccda6bfd249a196feac91dd15637"
+  },
+  {
+    "path": "tools/prepare_analysis_audio.py",
+    "bytes": 997,
+    "sha256": "5da15f7a6949a784fa4ba583e8c5140570134960c9fd6cf75fe913fd995c4654"
+  },
+  {
+    "path": "tools/replot_paper.py",
+    "bytes": 981,
+    "sha256": "9c46365ddcb1f34ee989df4abb4c59cc33ce8e70cb99243c90680c336ca6712e"
+  },
+  {
+    "path": "tools/smoke_inference.py",
+    "bytes": 2094,
+    "sha256": "aa0c633197b991f5106b8a492a125766fd3211a5338d1a3b53d4c7ce2009e265"
+  },
+  {
+    "path": "tools/verify_release.py",
+    "bytes": 4000,
+    "sha256": "d1cdd4d55cfeae52e1e33b616ee734bbc40609769aa8b216dfd3db61eb766dd8"
+  }
+]

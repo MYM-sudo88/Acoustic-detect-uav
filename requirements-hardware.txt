@@ -1,0 +1,5 @@
+-r requirements.txt
+librosa>=0.10
+pyserial>=3.5
+ftd2xx
+plotly>=5

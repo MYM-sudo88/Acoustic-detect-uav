@@ -1,0 +1,140 @@
+{
+  "array": {
+    "num_channels": 32,
+    "spoke_radii_m": [
+      0.142914,
+      0.285819,
+      0.371985,
+      0.459226
+    ],
+    "channel_map": [
+      1,
+      0,
+      3,
+      2,
+      5,
+      4,
+      7,
+      6,
+      9,
+      8,
+      11,
+      10,
+      13,
+      12,
+      15,
+      14,
+      17,
+      16,
+      19,
+      18,
+      21,
+      20,
+      23,
+      22,
+      25,
+      24,
+      27,
+      26,
+      29,
+      28,
+      31,
+      30
+    ],
+    "sound_speed": 343.0,
+    "steering_delay_sign": -1.0
+  },
+  "split_files": {
+    "train": [
+      "strong_1_hhxx_1_ch15.wav",
+      "strong_2_hhxx_2_ch15.wav",
+      "strong_4_hhxx_4_ch15.wav"
+    ],
+    "val": [
+      "strong_3_hhxx_3_ch15.wav"
+    ],
+    "test": [
+      "strong_5_hhxx_5_ch15.wav"
+    ]
+  },
+  "angle_balanced_v4": {
+    "synthesis_hz": 48000,
+    "feature_hz": 16000,
+    "scene_seconds": 0.8,
+    "train_azimuths_deg": [
+      -180,
+      -170,
+      -160,
+      -150,
+      -140,
+      -130,
+      -120,
+      -110,
+      -100,
+      -90,
+      -80,
+      -70,
+      -60,
+      -50,
+      -40,
+      -30,
+      -20,
+      -10,
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170
+    ],
+    "train_elevations_deg": [
+      0,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70
+    ],
+    "train_repeats_per_direction": 2,
+    "train_snr_db_range": [
+      -10,
+      10
+    ],
+    "random_validation_scenes": 99,
+    "fixed_azimuths_deg": [
+      -70,
+      0,
+      50,
+      70,
+      120
+    ],
+    "fixed_elevations_deg": [
+      0,
+      15,
+      30,
+      45,
+      60
+    ],
+    "fixed_repeats_per_direction": 2,
+    "validation_snr_db_range": [
+      -10,
+      10
+    ],
+    "seed": 1,
+    "note": "New stratified 48 kHz simulated scenes from the original May-11 source WAV split. Not the original May-11 scene sequence. strong_5 remains held out."
+  }
+}

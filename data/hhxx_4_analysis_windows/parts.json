@@ -1,0 +1,31 @@
+{
+  "original_file": "datasets_hhxx/hhxx_4.wav",
+  "sample_rate": 48000,
+  "channels": 32,
+  "original_subtype": "PCM_16",
+  "reconstruction_seconds": 26,
+  "parts": [
+    {
+      "file": "part_01.wav",
+      "start_sample": 24000,
+      "frames": 96000,
+      "start_seconds": 0.5,
+      "end_seconds": 2.5
+    },
+    {
+      "file": "part_02.wav",
+      "start_sample": 168000,
+      "frames": 48000,
+      "start_seconds": 3.5,
+      "end_seconds": 4.5
+    },
+    {
+      "file": "part_03.wav",
+      "start_sample": 960000,
+      "frames": 240000,
+      "start_seconds": 20.0,
+      "end_seconds": 25.0
+    }
+  ],
+  "note": "Only listed original intervals are provided. Reconstruction zero-pads every unprovided interval. Use only the specified analysis windows."
+}

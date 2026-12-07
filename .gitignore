@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+~$*
+.env
+.env.*
+credentials.json
+*_credentials.json
+*.log
+**/cache*/
+**/runs/
+reproduced/
+*.zip
+fpga_acoustic/datasets_hhxx/hhxx_4_analysis_windows.wav
+fpga_acoustic/record_wav/examples_pair_features/outputs/
+# The supplied .pt, .npz, WAV snippets and result CSVs are intentional release assets.

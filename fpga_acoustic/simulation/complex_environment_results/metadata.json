@@ -1,0 +1,43 @@
+{
+  "array_height_m": 0.5,
+  "source_range_m": 10.0,
+  "az_deg": 0.0,
+  "el_deg": 30.0,
+  "snr_db": 5.0,
+  "repeats": 50,
+  "seed": 20261126,
+  "source_audio": "G:\\acoustic_python\\fpga_acoustic\\datasets_hhxx\\extract_3\\strong_5_hhxx_5_ch15.wav",
+  "model": "G:\\acoustic_python\\TDOA_Models_5_11_hhxx\\tdoa_cnn.pt",
+  "normalization": "G:\\acoustic_python\\TDOA_Models_5_11_hhxx\\tdoa_cnn_norm.npz",
+  "band_hz": [
+    500.0,
+    1949.0
+  ],
+  "fs_synthesis": 48000,
+  "fs_processing": 16000,
+  "segment_seconds": 0.8,
+  "early_reflections": [
+    "ground",
+    "wall_y_5m"
+  ],
+  "room_size_m": [
+    20.0,
+    12.0,
+    8.0
+  ],
+  "room_rt60_target_s": [
+    0.5,
+    0.7
+  ],
+  "room_rt60_rir_estimate_s": {
+    "0.5": 0.47288430935818376,
+    "0.7": 0.6868486162687274
+  },
+  "room_drr_db": 5.0,
+  "doppler_speed_sign": "positive approaches array",
+  "notes": [
+    "Synthetic propagation conditions; not a measured real environment.",
+    "Room RT60 values are Sabine targets; RIR decay estimates are also reported.",
+    "Radial motion uses microphone-specific retarded times and constant amplitude."
+  ]
+}

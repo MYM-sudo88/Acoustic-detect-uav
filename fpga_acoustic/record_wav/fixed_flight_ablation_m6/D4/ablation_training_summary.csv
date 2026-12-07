@@ -1,0 +1,7 @@
+﻿Model,PHATInput,MultiPHAT,SoftLabel,ExpectedRegression,BestEpoch,Test_MAE_Argmax_samples,Test_RMSE_Argmax_samples,Test_P95_Argmax_samples,Test_MAE_Expected_samples,Test_RMSE_Expected_samples,Test_P95_Expected_samples
+M1,Standard PHAT,0,0,0,,,,,,,
+M2,Multi-PHAT,1,0,0,,,,,,,
+M3,Standard PHAT,0,1,0,,,,,,,
+M4,Standard PHAT,0,1,1,,,,,,,
+M5,Multi-PHAT,1,1,0,,,,,,,
+M6,Multi-PHAT,1,1,1,1,3.245059013366699,8.679045677185059,14.986345624923697,2.987520933151245,7.731642723083496,14.462055683135985

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If using this research code, please cite the associated UAV acoustic localization manuscript."
+title: "UAV Acoustic Source Localization Method and System Development Based on an Optimized Microphone Array and CNN-SRP-PHAT"
+type: software
+version: "2026.12.07"
+date-released: "2026-12-07"
+authors:
+  - family-names: Mao
+    given-names: Yimin
+  - family-names: Shao
+    given-names: Jiaru
+  - family-names: Yang
+    given-names: Yu
+  - family-names: Zheng
+    given-names: Zijun
+  - family-names: Zhang
+    given-names: Fengshi
+  - family-names: Fang
+    given-names: Zhou

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-07",
+  "scope": "code + core data + available weights",
+  "excluded": [
+    ".git, editor/assistant caches, document-conversion dependencies",
+    "full multichannel recordings and video",
+    "large feature/map caches",
+    "obsolete Neural-SRP and old icoDOA adapters",
+    "credentials and raw process logs"
+  ],
+  "known_missing": [
+    "original real_rtk_ablation_M1_M6 checkpoints were not found locally",
+    "full real RTK waveform/feature dataset intentionally omitted"
+  ],
+  "profile": "ico_r2_32ch_496pairs_unit_upper_48k_balanced_v4"
+}

@@ -1,0 +1,4 @@
+model	n_windows	num_channels	num_pairs	pair_set	az_mae_deg	az_rmse_deg	az_p95_deg	el_mae_deg	el_rmse_deg	el_p95_deg	doa_mae_deg	doa_rmse_deg	doa_p95_deg
+D1	448	32	496	all	2.022 	2.527 	4.713 	5.665 	7.033 	12.877 	6.418 	7.448 	12.915 
+D2	448	32	496	all	3.197 	3.784 	6.215 	4.705 	5.994 	10.665 	6.029 	7.045 	11.689 
+D4	448	32	496	all	3.215 	3.732 	6.215 	4.020 	4.804 	9.663 	5.347 	6.030 	10.731 
