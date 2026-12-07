@@ -1,8 +1,12 @@
-# 优化麦克风阵列与CNN-SRP-PHAT无人机声源定位
+## 项目说明
 
-本目录是2026-12-07整理的GitHub发布副本，范围为**核心代码＋核心数据＋现有权重**。
-原项目、原数据及原Git暂存区保持不变。目录内已经去掉文档转换缓存、历史压缩包、
-旧版Neural-SRP/icoDOA试验、大型特征缓存、完整录音和视频，以及不必要的采集日志。
+本仓库提供尚未发表的论文 **《UAV Acoustic Source Localization Method and
+System Development Based on an Optimized Microphone Array and CNN-SRP-PHAT》**
+所对应的代码、部分数据及预训练模型权重。论文发表后，将补充正式出版信息和引用格式。
+
+项目内容包括麦克风阵列优化、CNN-SRP-PHAT训练与评估、基线方法对比、
+仿真实验及真实飞行误差分析。所使用的第三方代码及其适用许可证见
+`THIRD_PARTY_NOTICES.md`。
 
 ## 主要内容
 
