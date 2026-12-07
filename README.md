@@ -1,4 +1,18 @@
-# UAV acoustic localization with an optimized microphone array and CNN-SRP-PHAT
+## About This Repository
+
+This repository contains the code, selected data, and pretrained model weights
+associated with the manuscript:
+
+**“UAV Acoustic Source Localization Method and System Development Based on an
+Optimized Microphone Array and CNN-SRP-PHAT.”**
+
+The manuscript is currently unpublished. Publication details and citation
+information will be updated when available.
+
+The repository includes microphone array optimization, CNN-SRP-PHAT training
+and evaluation, baseline comparisons, simulation experiments, and real-flight
+error analysis. Third-party code and its applicable licenses are documented
+in `THIRD_PARTY_NOTICES.md`.
 
 [中文说明](README_zh.md) · [Experiment map](docs/EXPERIMENTS.md) · [Data and models](docs/DATA_AND_MODELS.md)
 
